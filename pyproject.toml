@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autoinsight"
+version = "2.0.0"
+description = "A self-correcting multi-agent AutoML system built on LangGraph"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=0.2",
+    "langchain-core>=0.3",
+    "langchain-groq>=0.2",
+    "langchain-google-genai>=2.0",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.10",
+    "lightgbm>=4.6",
+    "optuna>=4.0",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "requests>=2.31",
+    "openpyxl>=3.1",
+    "xlrd>=2.0",
+    "pyarrow>=14.0",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.111", "uvicorn[standard]>=0.29", "python-multipart>=0.0.9"]
+dev = ["autoinsight[api]", "pytest>=8", "httpx>=0.27", "ruff>=0.6"]
+
+[project.scripts]
+autoinsight = "autoinsight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

@@ -1,0 +1,813 @@
+customer_id,signup_date,tenure_months,monthly_charge,lifetime_value,support_tickets,contract,region,paperless_billing,currency,last_note,final_bill_adjustment,churned
+C100000,2023-05-09,23.0,21.24,$495.93,2,monthly,south,yes,USD,billing error again this month at home on weekends,-5.54,no
+C100007,2022-06-07,19.0,46.68,$830.60,0,yearly,west,yes,USD,quick and friendly support on weekends at home,-6.59,no
+C100014,2023-12-31,16.0,43.37,$692.58,1,monthly,,yes,USD,billing error again this month in the evening since the last update,2.25,no
+C100021,2024-04-05,24.0,41.94,$918.97,1,yearly,west,no,USD,billing error again this month for my family in the evening,-11.11,no
+C100028,2022-10-10,16.0,46.2,$764.81,1,monthly,west,yes,USD,no problems with the service in the evening at home,7.45,no
+C100035,2022-04-09,33.0,46.49,"$1,481.68",3,yearly,north,yes,USD,,-1.8,no
+C100042,2023-08-16,,67.57,"$1,845.04",0,monthly,west,no,USD,everything works well so far in the office on weekends,3.0,no
+C100049,2022-04-23,23.0,45.58,"$1,027.38",5,monthly,south,no,USD,good price for the speed in the evening in the office,7.61,no
+C100056,2022-05-26,6.0,64.26,$350.98,1,monthly,south,no,USD,no problems with the service for my family at home,-5.93,no
+C100063,2023-08-25,3.0,69.41,$187.91,1,yearly,south,yes,USD,no problems with the service in the evening in the office,-4.3,no
+C100070,2021-02-08,7.0,48.54,$328.19,1,monthly,east,yes,USD,quick and friendly support in the office since the last update,9.17,no
+C100077,2021-04-13,26.0,64.41,"$1,594.84",0,monthly,east,yes,USD,everything works well so far since the last update in the office,-1.16,no
+C100084,2021-10-02,22.0,92.2,"$2,211.19",1,monthly,,yes,USD,support never answered my request on weekends on weekends,-0.52,no
+C100091,2021-05-27,5.0,67.94,$358.74,3,yearly,west,yes,USD,billing error again this month at home since the last update,0.93,no
+C100098,2021-02-21,26.0,50.25,"$1,271.86",1,monthly,south,yes,USD,billing error again this month on weekends since the last update,4.32,no
+C100105,2023-06-17,12.0,60.8,$694.58,2,monthly,east,no,USD,good price for the speed on weekends at home,5.42,no
+C100112,2021-03-22,12.0,45.12,$494.63,0,yearly,south,no,USD,good price for the speed on weekends at home,0.45,no
+C100119,2021-06-09,43.0,66.99,"$2,663.71",0,yearly,south,yes,USD,good price for the speed at home in the evening,-1.37,no
+C100126,2021-02-20,21.0,77.88,"$1,714.78",4,monthly,east,no,USD,everything works well so far in the evening in the evening,-0.15,no
+C100133,2023-01-07,25.0,46.92,"$1,069.01",1,monthly,east,yes,USD,everything works well so far for my family in the office,1.24,no
+C100140,2021-07-31,25.0,58.15,"$1,536.62",1,monthly,,yes,USD,good price for the speed in the evening at home,5.36,no
+C100147,2023-09-11,5.0,82.47,$403.67,0,monthly,south,no,USD,no problems with the service at home in the office,0.55,no
+C100154,2023-03-10,26.0,52.85,"$1,424.41",1,monthly,,no,USD,,7.44,no
+C100161,2022-11-10,81.0,65.46,"$5,425.71",2,two-year,east,yes,USD,thinking about leaving for a cheaper provider in the evening in the evening,-3.51,no
+C100168,2021-08-11,8.0,43.17,$318.34,3,monthly,north,no,USD,no problems with the service since the last update on weekends,2.18,no
+C100175,2021-04-10,35.0,46.94,"$1,726.92",0,two-year,north,yes,USD,no problems with the service on weekends at home,7.18,no
+C100182,2024-02-26,38.0,52.58,"$2,148.90",4,monthly,south,no,USD,good price for the speed since the last update since the last update,5.27,no
+C100189,2021-09-08,38.0,101.17,"$3,544.94",3,monthly,east,yes,USD,everything works well so far in the office since the last update,1.36,no
+C100196,2022-06-08,13.0,54.64,$777.20,1,monthly,north,yes,USD,good price for the speed for my family in the evening,117.97,yes
+C100203,2022-10-14,16.0,52.46,$890.77,2,monthly,south,yes,USD,everything works well so far in the office on weekends,-2.91,no
+C100210,2022-12-08,8.0,51.86,$423.61,0,two-year,east,no,USD,support never answered my request on weekends on weekends,-0.64,no
+C100217,2024-02-22,,59.02,"$1,226.69",0,yearly,east,yes,USD,everything works well so far for my family on weekends,1.27,no
+C100224,2021-07-25,51.0,73.81,"$3,422.66",0,two-year,west,no,USD,quick and friendly support for my family on weekends,-1.02,no
+C100231,2023-02-27,12.0,65.41,$742.10,1,monthly,,yes,USD,no problems with the service since the last update in the office,-5.95,no
+C100238,2023-01-30,3.0,99.04,$321.25,0,monthly,south,no,USD,billing error again this month in the evening since the last update,-85.06,yes
+C100245,2023-04-20,22.0,65.85,"$1,553.87",0,yearly,east,no,USD,no problems with the service at home since the last update,2.12,no
+C100252,2024-03-19,38.0,88.05,"$3,156.99",2,two-year,west,no,USD,no problems with the service in the office on weekends,3.42,no
+C100259,2022-12-19,17.0,66.98,"$1,149.37",4,monthly,east,yes,USD,no problems with the service in the evening for my family,-5.72,no
+C100266,2023-09-14,63.0,72.9,"$4,449.77",1,yearly,south,yes,USD,,-1.49,no
+C100273,2022-01-30,18.0,36.02,$607.78,1,monthly,north,yes,USD,slow connection and long outages on weekends since the last update,-6.85,no
+C100280,2021-11-06,21.0,59.71,"$1,324.54",1,yearly,south,yes,USD,,-2.31,no
+C100287,2023-01-03,8.0,60.76,$503.17,1,monthly,west,no,USD,no problems with the service since the last update since the last update,-112.99,yes
+C100294,2022-06-05,16.0,,$842.50,3,two-year,east,yes,USD,quick and friendly support for my family since the last update,0.26,no
+C100301,2021-01-15,37.0,23.25,$889.25,0,two-year,east,yes,USD,quick and friendly support since the last update for my family,-1.41,no
+C100308,2022-07-24,38.0,77.85,"$2,669.91",4,monthly,north,yes,USD,slow connection and long outages for my family for my family,-2.41,no
+C100315,2022-05-15,48.0,55.03,"$2,427.92",0,monthly,east,no,USD,everything works well so far on weekends in the evening,-4.95,no
+C100322,2023-08-20,36.0,54.11,"$1,914.51",1,monthly,east,yes,USD,quick and friendly support in the evening in the evening,-7.6,no
+C100329,2023-09-05,30.0,57.41,"$1,562.19",1,monthly,south,no,USD,billing error again this month at home for my family,-0.17,no
+C100336,2023-01-03,2.0,57.89,$116.24,3,monthly,east,no,USD,billing error again this month at home at home,-86.33,yes
+C100343,2021-09-06,11.0,69.33,$790.55,3,monthly,north,yes,USD,slow connection and long outages on weekends on weekends,49.71,yes
+C100350,2022-09-24,92.0,39.12,"$3,425.22",2,monthly,north,no,USD,good price for the speed in the evening for my family,-6.69,no
+C100357,2023-02-21,14.0,45.24,$658.34,0,monthly,west,yes,USD,quick and friendly support since the last update in the office,1.78,no
+C100364,2021-03-01,33.0,67.23,"$2,028.40",1,monthly,south,yes,USD,everything works well so far on weekends since the last update,5.49,no
+C100371,2023-05-18,20.0,64.62,"$1,186.01",1,two-year,west,yes,USD,quick and friendly support for my family in the office,-8.01,no
+C100378,2022-06-22,34.0,55.22,"$1,876.80",0,monthly,east,yes,USD,,2.69,no
+C100385,2021-07-10,22.0,51.67,"$1,029.54",0,two-year,west,yes,USD,billing error again this month in the office since the last update,-6.59,no
+C100392,2022-02-18,9.0,46.98,$444.66,0,monthly,east,no,USD,everything works well so far at home on weekends,2.14,no
+C100399,2023-10-30,11.0,60.95,$722.94,1,monthly,south,no,USD,quick and friendly support in the office for my family,6.04,no
+C100406,2021-11-08,27.0,83.25,"$2,026.00",2,two-year,west,no,USD,support never answered my request in the office at home,-0.02,no
+C100413,2021-10-23,14.0,42.96,$637.43,3,monthly,west,yes,USD,quick and friendly support since the last update at home,1.17,no
+C100420,2023-11-06,3.0,,$272.00,2,monthly,west,no,USD,good price for the speed at home in the office,54.69,yes
+C100427,2024-03-04,31.0,77.19,"$2,620.03",1,monthly,west,yes,USD,good price for the speed in the office in the evening,1.18,no
+C100434,2022-04-15,42.0,53.85,"$2,397.64",0,two-year,south,no,USD,good price for the speed in the evening since the last update,4.63,no
+C100441,2022-02-21,40.0,76.1,"$3,289.53",2,monthly,east,yes,USD,support never answered my request since the last update since the last update,-0.75,no
+C100448,2021-11-28,40.0,35.61,"$1,525.43",1,monthly,west,no,USD,everything works well so far on weekends in the evening,-0.57,no
+C100455,2023-01-07,5.0,30.83,$165.03,2,monthly,west,no,USD,no problems with the service in the evening since the last update,1.6,no
+C100462,2021-05-01,60.0,38.78,"$2,446.60",0,monthly,south,yes,USD,good price for the speed on weekends for my family,3.37,no
+C100469,2024-02-16,19.0,,"$1,122.10",1,yearly,west,no,USD,everything works well so far on weekends on weekends,-6.69,no
+C100476,2021-06-11,10.0,,$514.98,1,monthly,east,no,USD,quick and friendly support since the last update in the evening,0.25,no
+C100483,2023-09-14,15.0,,$839.08,0,yearly,north,yes,USD,good price for the speed in the office since the last update,-2.8,no
+C100490,2023-12-11,12.0,63.79,$792.73,0,two-year,east,no,USD,thinking about leaving for a cheaper provider for my family for my family,2.03,no
+C100497,2022-08-09,7.0,23.57,$160.47,2,monthly,,yes,USD,no problems with the service since the last update in the office,4.24,no
+C100504,2022-10-11,21.0,70.92,"$1,470.65",2,monthly,west,no,USD,no problems with the service on weekends at home,1.28,no
+C100511,2021-08-25,24.0,36.45,$807.02,0,monthly,south,yes,USD,billing error again this month in the office for my family,5.29,no
+C100518,2022-09-08,18.0,50.1,$867.69,3,monthly,north,no,USD,quick and friendly support in the evening on weekends,-4.05,no
+C100525,2023-01-11,23.0,54.57,"$1,308.96",0,monthly,east,yes,USD,support never answered my request for my family for my family,-1.67,no
+C100532,2023-03-17,18.0,41.19,$749.03,0,monthly,,yes,USD,,-4.05,no
+C100539,2022-12-10,12.0,37.32,$486.09,0,monthly,east,no,USD,everything works well so far at home on weekends,0.24,no
+C100546,2023-01-27,13.0,43.89,$542.63,1,yearly,west,yes,USD,good price for the speed at home since the last update,0.39,no
+C100553,2021-03-21,30.0,61.79,"$1,753.25",1,monthly,east,no,USD,everything works well so far since the last update on weekends,-0.81,no
+C100560,2021-01-31,6.0,72.62,$456.40,1,two-year,south,yes,USD,everything works well so far since the last update on weekends,-4.96,no
+C100567,2022-04-07,14.0,72.16,"$1,102.51",0,monthly,west,yes,USD,quick and friendly support for my family in the office,-0.31,no
+C100574,2021-08-17,39.0,44.1,"$1,674.20",1,monthly,north,no,USD,slow connection and long outages since the last update on weekends,-1.79,no
+C100581,2024-01-13,,47.75,"$1,168.34",2,monthly,west,yes,USD,thinking about leaving for a cheaper provider in the office in the evening,2.48,no
+C100588,2023-04-17,33.0,45.43,"$1,365.65",1,monthly,east,yes,USD,support never answered my request at home at home,-1.1,no
+C100595,2022-09-26,,70.1,"$1,393.92",2,monthly,,no,USD,support never answered my request in the office in the office,4.76,no
+C100602,2023-04-02,8.0,25.33,$219.23,0,yearly,west,no,USD,good price for the speed in the office in the office,0.95,no
+C100609,2021-08-09,15.0,84.29,"$1,384.94",0,two-year,south,yes,USD,support never answered my request since the last update on weekends,-7.6,no
+C100616,2023-07-11,23.0,53.27,"$1,222.98",1,monthly,west,yes,USD,billing error again this month on weekends on weekends,-0.71,no
+C100623,2023-02-15,15.0,47.9,$769.38,0,yearly,west,yes,USD,no problems with the service at home in the evening,-5.85,no
+C100630,2023-08-25,18.0,68.11,"$1,156.45",3,monthly,north,yes,USD,support never answered my request at home in the office,-79.03,yes
+C100637,2022-07-02,24.0,80.59,"$1,991.40",1,monthly,west,yes,USD,quick and friendly support in the evening at home,102.26,yes
+C100644,2023-03-20,38.0,68.17,"$2,804.65",0,monthly,east,yes,USD,everything works well so far in the office in the evening,-0.11,no
+C100651,2024-01-05,15.0,80.95,"$1,177.79",2,two-year,,yes,USD,no problems with the service in the office in the office,1.82,no
+C100658,2022-02-12,45.0,64.42,"$2,978.86",3,monthly,,yes,USD,thinking about leaving for a cheaper provider on weekends for my family,-5.91,no
+C100665,2022-08-15,21.0,84.13,"$1,852.97",0,yearly,east,no,USD,no problems with the service on weekends for my family,-9.2,no
+C100672,2023-03-27,40.0,84.41,"$3,133.80",2,monthly,north,yes,USD,everything works well so far at home in the office,-2.27,no
+C100679,2021-02-04,44.0,60.21,"$2,521.62",3,yearly,north,yes,USD,good price for the speed since the last update on weekends,-1.04,no
+C100686,2022-09-25,63.0,87.91,"$5,641.47",0,monthly,south,yes,USD,slow connection and long outages in the office in the evening,-6.19,no
+C100693,2021-07-16,43.0,64.97,"$2,659.08",1,monthly,east,no,USD,thinking about leaving for a cheaper provider for my family at home,0.38,no
+C100700,2023-02-19,43.0,,"$2,547.55",0,yearly,west,yes,USD,,1.28,no
+C100707,2021-08-02,62.0,,"$2,624.58",0,monthly,west,yes,USD,no problems with the service for my family on weekends,2.64,no
+C100714,2021-03-26,4.0,56.8,$240.05,1,monthly,west,no,USD,everything works well so far since the last update for my family,6.35,no
+C100721,2024-02-19,9.0,76.0,$678.53,1,yearly,north,yes,USD,everything works well so far since the last update for my family,3.32,no
+C100728,2021-10-08,42.0,38.37,"$1,629.49",0,monthly,east,no,USD,no problems with the service in the evening in the office,-1.49,no
+C100735,2022-03-11,2.0,73.69,$151.38,3,monthly,west,yes,USD,no problems with the service for my family at home,58.15,yes
+C100742,2022-10-21,24.0,,"$1,581.39",2,monthly,east,no,USD,quick and friendly support on weekends in the office,2.47,no
+C100749,2022-02-26,24.0,67.0,"$1,658.62",0,monthly,,no,USD,good price for the speed since the last update in the office,-4.27,no
+C100756,2022-10-31,5.0,22.28,$110.33,0,monthly,north,no,USD,good price for the speed in the evening in the evening,5.44,no
+C100763,2024-03-20,10.0,60.14,$552.38,1,monthly,west,yes,USD,good price for the speed in the office in the office,3.7,no
+C100770,2021-02-18,34.0,73.67,"$2,516.60",1,yearly,south,yes,USD,everything works well so far on weekends in the office,-0.92,no
+C100777,2021-09-08,31.0,48.27,"$1,496.08",2,two-year,west,yes,USD,everything works well so far since the last update since the last update,-2.6,no
+C100784,2022-04-04,13.0,63.63,$858.42,1,yearly,east,no,USD,good price for the speed in the office in the evening,15.58,no
+C100791,2023-01-20,11.0,19.19,$230.50,2,monthly,north,no,USD,,3.45,no
+C100798,2022-09-05,12.0,,$808.72,5,monthly,north,no,USD,good price for the speed in the evening since the last update,58.39,yes
+C100805,2024-02-15,30.0,50.08,"$1,537.41",2,yearly,,yes,USD,no problems with the service in the evening in the office,7.37,no
+C100812,2021-07-08,6.0,,$485.05,1,yearly,south,yes,USD,,4.03,no
+C100819,2023-12-31,22.0,28.83,$631.69,0,yearly,west,no,USD,good price for the speed for my family on weekends,0.87,no
+C100826,2021-04-07,6.0,,$440.67,3,monthly,south,no,USD,no problems with the service at home for my family,-74.25,yes
+C100833,2021-07-15,40.0,57.74,"$2,407.29",2,monthly,south,yes,USD,billing error again this month at home since the last update,-110.61,yes
+C100840,2022-06-07,25.0,76.54,"$1,929.26",2,two-year,south,yes,USD,thinking about leaving for a cheaper provider at home since the last update,2.94,no
+C100847,2022-07-23,51.0,45.34,"$2,273.67",0,monthly,east,yes,USD,thinking about leaving for a cheaper provider for my family at home,-6.29,no
+C100854,2024-02-05,2.0,50.87,$104.90,0,monthly,north,yes,USD,everything works well so far in the office on weekends,1.75,no
+C100861,2021-11-02,3.0,102.36,$313.64,1,two-year,south,yes,USD,no problems with the service at home since the last update,2.3,no
+C100868,2022-07-22,,47.06,$561.38,2,monthly,west,yes,USD,thinking about leaving for a cheaper provider in the evening at home,-6.36,no
+C100875,2023-04-23,57.0,49.29,"$2,730.19",0,two-year,north,yes,USD,everything works well so far in the evening on weekends,7.88,no
+C100882,2023-01-26,8.0,57.02,$492.09,0,monthly,south,yes,USD,quick and friendly support at home in the evening,-4.69,no
+C100889,2021-10-26,50.0,43.59,"$2,030.88",1,monthly,south,yes,USD,thinking about leaving for a cheaper provider since the last update for my family,4.31,no
+C100896,2021-06-20,24.0,83.43,"$2,011.01",1,monthly,south,yes,USD,quick and friendly support at home since the last update,-2.14,no
+C100903,2021-08-04,24.0,93.05,"$2,294.41",0,yearly,south,yes,USD,support never answered my request for my family for my family,1.31,no
+C100910,2022-05-05,35.0,49.33,"$1,595.34",0,monthly,north,no,USD,slow connection and long outages in the office for my family,-2.66,no
+C100917,2021-11-26,9.0,30.93,$261.68,1,yearly,,no,USD,quick and friendly support in the evening for my family,10.24,no
+C100924,2022-09-20,13.0,83.1,"$1,042.01",2,monthly,west,no,USD,thinking about leaving for a cheaper provider for my family on weekends,55.41,yes
+C100931,2021-06-09,7.0,81.95,$585.06,0,yearly,north,yes,USD,thinking about leaving for a cheaper provider at home in the evening,7.45,no
+C100938,2021-03-06,23.0,76.79,"$1,634.15",2,monthly,west,yes,USD,slow connection and long outages for my family since the last update,3.25,no
+C100945,2023-05-13,70.0,82.82,"$6,106.87",1,monthly,south,yes,USD,billing error again this month on weekends in the evening,2.9,no
+C100952,2023-04-21,16.0,46.38,$769.11,3,monthly,west,yes,USD,quick and friendly support at home on weekends,-47.28,yes
+C100959,2021-12-05,31.0,58.97,"$1,938.92",1,yearly,south,no,USD,thinking about leaving for a cheaper provider for my family since the last update,-0.92,no
+C100966,2022-05-04,28.0,37.09,$984.75,2,monthly,south,no,USD,everything works well so far since the last update at home,2.55,no
+C100973,2022-04-29,25.0,36.47,$919.33,0,yearly,east,yes,USD,slow connection and long outages in the evening in the office,0.72,no
+C100980,2021-04-18,19.0,79.66,"$1,622.19",1,monthly,south,no,USD,everything works well so far for my family at home,-0.55,no
+C100987,2021-11-30,52.0,49.91,"$2,562.40",3,yearly,west,no,USD,no problems with the service at home in the evening,-5.57,no
+C100994,2021-11-14,23.0,103.03,"$2,403.03",0,two-year,west,no,USD,slow connection and long outages in the office in the evening,42.06,yes
+C101001,2022-04-05,15.0,63.34,$933.03,2,monthly,east,yes,USD,everything works well so far since the last update on weekends,2.55,no
+C101008,2023-03-31,45.0,50.47,"$2,380.16",2,monthly,east,no,USD,support never answered my request on weekends since the last update,-1.85,no
+C101015,2022-01-05,38.0,76.36,"$2,975.88",0,two-year,west,no,USD,no problems with the service at home in the office,1.5,no
+C101022,2022-12-24,27.0,94.42,"$2,677.53",0,two-year,west,yes,USD,,-0.5,no
+C101029,2022-03-04,20.0,70.75,"$1,547.85",2,two-year,north,yes,USD,,-4.14,no
+C101036,2022-09-02,63.0,40.09,"$2,666.43",0,monthly,north,yes,USD,,-3.62,no
+C101043,2023-05-04,22.0,68.68,"$1,532.88",1,yearly,east,yes,USD,everything works well so far at home in the office,-2.95,no
+C101050,2022-10-23,14.0,86.76,"$1,154.98",4,monthly,,no,USD,support never answered my request at home since the last update,-112.27,yes
+C101057,2021-07-31,34.0,,"$1,810.83",0,monthly,north,no,USD,quick and friendly support for my family on weekends,-0.98,no
+C101064,2024-04-04,18.0,48.07,$942.50,0,yearly,west,yes,USD,,4.67,no
+C101071,2023-04-08,22.0,,"$1,937.96",2,monthly,west,yes,USD,billing error again this month in the evening since the last update,108.7,yes
+C101078,2023-02-01,17.0,64.52,"$1,014.08",1,monthly,east,yes,USD,slow connection and long outages at home at home,-8.29,no
+C101085,2022-02-24,20.0,42.15,$872.09,1,monthly,east,yes,USD,thinking about leaving for a cheaper provider on weekends in the evening,2.9,no
+C101092,2022-01-18,5.0,55.16,$249.47,0,monthly,east,yes,USD,no problems with the service in the office since the last update,-1.78,no
+C101099,2021-04-26,11.0,48.4,$490.64,0,monthly,north,no,USD,support never answered my request for my family in the evening,-0.39,no
+C101106,2022-06-03,12.0,67.33,$787.18,0,yearly,south,yes,USD,,10.55,no
+C101113,2021-05-27,18.0,63.97,"$1,058.55",1,monthly,west,yes,USD,everything works well so far in the office for my family,6.1,no
+C101120,2022-06-08,27.0,82.71,"$2,300.49",3,two-year,east,yes,USD,,2.52,no
+C101127,2023-12-20,10.0,74.77,$747.49,2,two-year,east,no,USD,quick and friendly support on weekends since the last update,3.98,no
+C101134,2024-01-20,82.0,33.86,"$2,712.88",2,two-year,east,yes,USD,quick and friendly support on weekends for my family,0.59,no
+C101141,2021-02-23,20.0,69.33,"$1,483.98",1,yearly,south,yes,USD,billing error again this month for my family on weekends,4.04,no
+C101148,2022-11-22,30.0,78.14,"$2,276.67",1,monthly,west,no,USD,good price for the speed since the last update at home,-2.4,no
+C101155,2021-12-01,9.0,,$599.93,0,monthly,north,yes,USD,billing error again this month at home since the last update,-2.81,no
+C101162,2021-08-07,10.0,80.54,$770.61,3,monthly,east,yes,USD,slow connection and long outages in the evening on weekends,-104.13,yes
+C101169,2023-11-06,63.0,52.11,"$2,969.34",0,monthly,,yes,USD,billing error again this month at home at home,6.59,no
+C101176,2021-05-07,35.0,44.89,"$1,641.02",1,monthly,east,yes,USD,support never answered my request in the office for my family,6.5,no
+C101183,2021-04-09,20.0,78.74,"$1,620.53",1,two-year,east,yes,USD,no problems with the service in the evening for my family,-2.37,no
+C101190,2021-04-29,6.0,42.82,$252.59,2,two-year,west,yes,USD,quick and friendly support since the last update in the office,4.88,no
+C101197,2021-09-14,62.0,23.13,"$1,525.06",5,yearly,west,yes,USD,good price for the speed at home at home,-0.54,no
+C101204,2021-12-20,10.0,80.46,$777.43,0,monthly,south,no,USD,slow connection and long outages on weekends at home,4.53,no
+C101211,2021-11-22,15.0,48.96,$692.42,2,two-year,north,yes,USD,everything works well so far in the evening at home,-1.18,no
+C101218,2021-09-16,20.0,56.49,"$1,024.34",1,yearly,west,yes,USD,everything works well so far in the office for my family,4.04,no
+C101225,2023-10-03,29.0,36.84,$999.49,0,monthly,east,yes,USD,everything works well so far in the evening on weekends,-0.33,no
+C101232,2023-09-10,23.0,38.14,$868.33,1,monthly,west,yes,USD,good price for the speed since the last update in the evening,-1.05,no
+C101239,2021-05-22,,41.18,$875.24,1,monthly,south,yes,USD,no problems with the service since the last update in the evening,0.03,no
+C101246,2021-07-05,76.0,55.51,"$4,171.72",1,monthly,east,yes,USD,quick and friendly support since the last update at home,0.78,no
+C101253,2024-02-12,24.0,68.66,"$1,500.81",2,yearly,east,yes,USD,everything works well so far in the evening since the last update,-2.26,no
+C101260,2023-06-16,31.0,20.64,$579.22,0,monthly,south,yes,USD,slow connection and long outages for my family on weekends,-5.48,no
+C101267,2021-05-27,39.0,75.54,"$3,049.81",0,monthly,east,yes,USD,thinking about leaving for a cheaper provider for my family at home,7.09,no
+C101274,2021-05-29,4.0,40.72,$160.12,1,monthly,south,no,USD,support never answered my request for my family in the office,-1.48,no
+C101281,2022-11-13,13.0,42.81,$588.33,0,two-year,west,no,USD,good price for the speed at home since the last update,-7.33,no
+C101288,2021-01-04,93.0,,"$7,377.85",2,monthly,north,yes,USD,no problems with the service since the last update at home,-9.18,no
+C101295,2023-07-20,12.0,60.66,$707.75,2,yearly,west,yes,USD,quick and friendly support in the office in the evening,-11.37,no
+C101302,2024-02-15,,34.34,$749.14,0,monthly,east,no,USD,everything works well so far in the evening in the evening,-2.38,no
+C101309,2022-11-05,8.0,95.2,$801.96,1,yearly,north,yes,USD,everything works well so far in the office for my family,5.72,no
+C101316,2023-10-27,8.0,46.51,$344.81,0,yearly,north,no,USD,everything works well so far for my family in the office,-6.57,no
+C101323,2022-09-04,48.0,66.45,"$3,384.67",1,yearly,west,yes,USD,no problems with the service since the last update for my family,-1.18,no
+C101330,2023-11-13,16.0,65.6,"$1,021.66",2,yearly,east,yes,USD,everything works well so far in the evening on weekends,65.27,yes
+C101337,2022-06-13,21.0,87.4,"$1,743.27",2,monthly,north,yes,USD,billing error again this month on weekends in the office,4.67,no
+C101344,2021-12-16,18.0,53.8,$962.30,1,monthly,west,yes,USD,support never answered my request since the last update at home,1.65,no
+C101351,2021-11-03,6.0,80.15,$495.08,1,monthly,north,no,USD,everything works well so far on weekends in the evening,1.47,no
+C101358,2021-01-07,20.0,48.65,"$1,038.82",1,monthly,south,yes,USD,no problems with the service at home in the office,5.7,no
+C101365,2024-04-09,47.0,82.2,"$4,112.46",3,monthly,south,no,USD,support never answered my request in the evening in the evening,6.91,no
+C101372,2021-02-02,12.0,48.27,$525.42,1,yearly,east,no,USD,support never answered my request at home on weekends,4.38,no
+C101379,2022-05-03,31.0,55.48,"$1,604.28",2,monthly,south,no,USD,thinking about leaving for a cheaper provider at home on weekends,-2.23,no
+C101386,2022-01-04,47.0,96.13,"$4,371.66",1,monthly,west,yes,USD,billing error again this month for my family in the office,-5.29,no
+C101393,2023-02-10,8.0,67.71,$494.00,0,yearly,west,yes,USD,no problems with the service at home since the last update,-4.14,no
+C101400,2023-05-28,41.0,63.98,"$2,595.67",2,yearly,south,yes,USD,good price for the speed in the office on weekends,-7.05,no
+C101407,2022-12-03,3.0,102.36,$304.16,1,two-year,east,yes,USD,no problems with the service since the last update at home,7.58,no
+C101414,2021-04-12,36.0,68.5,"$2,477.58",0,monthly,north,no,USD,slow connection and long outages for my family for my family,-0.63,no
+C101421,2024-03-03,17.0,47.31,$780.11,1,monthly,south,no,USD,everything works well so far on weekends in the evening,0.69,no
+C101428,2023-10-16,8.0,75.22,$570.35,0,yearly,north,yes,USD,everything works well so far for my family for my family,0.97,no
+C101435,2021-10-23,20.0,40.73,$829.08,2,monthly,west,yes,USD,good price for the speed since the last update since the last update,8.46,no
+C101442,2022-10-24,13.0,82.31,$975.10,4,yearly,north,no,USD,slow connection and long outages for my family in the office,-117.39,yes
+C101449,2021-07-08,4.0,83.71,$304.03,2,monthly,,no,USD,quick and friendly support since the last update in the office,5.02,no
+C101456,2022-10-22,46.0,51.69,"$2,494.04",1,monthly,east,yes,USD,good price for the speed since the last update for my family,1.41,no
+C101463,2023-12-18,49.0,50.7,"$2,330.70",0,yearly,east,yes,USD,no problems with the service on weekends for my family,-0.46,no
+C101470,2023-11-02,9.0,,$546.63,0,yearly,south,yes,USD,no problems with the service since the last update at home,-7.73,no
+C101477,2022-09-06,16.0,,$945.51,1,yearly,east,yes,USD,quick and friendly support for my family in the office,3.94,no
+C101484,2022-07-12,15.0,44.4,$675.95,1,monthly,south,yes,USD,no problems with the service on weekends at home,-2.9,no
+C101491,2023-02-12,,72.23,"$1,232.30",1,yearly,west,no,USD,good price for the speed at home for my family,-1.73,no
+C101498,2022-11-26,7.0,25.25,$182.51,3,monthly,west,yes,USD,billing error again this month at home at home,1.09,no
+C101505,2023-01-24,43.0,54.21,"$2,396.29",1,monthly,south,no,USD,no problems with the service on weekends on weekends,0.56,no
+C101512,2024-03-05,23.0,54.73,"$1,234.62",0,monthly,west,yes,USD,quick and friendly support at home since the last update,4.79,no
+C101519,2023-07-31,10.0,57.08,$619.55,1,monthly,west,yes,USD,quick and friendly support for my family for my family,-2.59,no
+C101526,2023-05-03,15.0,67.53,"$1,064.75",1,monthly,north,no,USD,billing error again this month at home at home,0.84,no
+C101533,2023-10-06,12.0,39.9,$444.20,0,monthly,north,no,USD,no problems with the service in the office in the office,1.31,no
+C101540,2021-02-14,19.0,72.59,"$1,304.53",2,monthly,north,no,USD,everything works well so far for my family in the office,102.7,yes
+C101547,2023-04-25,36.0,58.76,"$1,950.08",2,monthly,north,yes,USD,everything works well so far in the office since the last update,2.97,no
+C101554,2021-10-16,36.0,50.3,"$1,887.50",2,monthly,north,yes,USD,everything works well so far at home on weekends,-0.88,no
+C101561,2021-01-09,9.0,37.4,$315.85,2,two-year,west,yes,USD,good price for the speed at home on weekends,5.13,no
+C101568,2021-01-09,24.0,40.7,$967.45,1,two-year,west,yes,USD,slow connection and long outages for my family since the last update,-2.75,no
+C101575,2023-10-05,10.0,68.49,$629.10,2,monthly,north,no,USD,thinking about leaving for a cheaper provider on weekends on weekends,-65.92,yes
+C101582,2023-01-13,4.0,44.65,$192.06,2,monthly,west,yes,USD,thinking about leaving for a cheaper provider in the evening on weekends,0.0,no
+C101589,2021-02-23,9.0,63.16,$596.41,0,monthly,south,yes,USD,good price for the speed in the evening since the last update,5.03,no
+C101596,2022-10-16,22.0,81.12,"$1,843.44",2,monthly,south,yes,USD,thinking about leaving for a cheaper provider in the office since the last update,80.9,yes
+C101603,2023-10-30,5.0,80.59,$418.96,1,monthly,east,yes,USD,quick and friendly support in the office for my family,-2.41,no
+C101610,2024-01-10,12.0,90.09,"$1,051.29",1,monthly,east,yes,USD,everything works well so far for my family for my family,-1.25,no
+C101617,2021-01-05,31.0,56.67,"$1,647.72",1,monthly,north,yes,USD,slow connection and long outages on weekends at home,0.85,no
+C101624,2021-11-30,13.0,42.47,$498.90,2,monthly,west,no,USD,no problems with the service at home in the office,-0.55,no
+C101631,2023-07-22,12.0,,$947.05,0,yearly,south,yes,USD,good price for the speed in the evening in the office,1.45,no
+C101638,2021-09-13,10.0,67.57,$730.83,1,monthly,south,no,USD,no problems with the service in the evening since the last update,-6.91,no
+C101645,2023-02-09,3.0,82.23,$223.38,0,two-year,south,yes,USD,slow connection and long outages in the office on weekends,6.34,no
+C101652,2023-02-27,18.0,62.2,"$1,051.09",1,yearly,west,yes,USD,,2.57,no
+C101659,2021-02-04,23.0,,"$1,931.15",1,monthly,north,yes,USD,good price for the speed since the last update for my family,-3.37,no
+C101666,2021-08-21,24.0,77.23,"$1,695.49",2,yearly,north,no,USD,quick and friendly support for my family since the last update,5.82,no
+C101673,2023-06-27,9.0,74.9,$646.73,1,two-year,east,yes,USD,quick and friendly support on weekends since the last update,2.02,no
+C101680,2023-09-09,9.0,71.06,$671.72,0,monthly,west,yes,USD,billing error again this month in the evening for my family,6.23,no
+C101687,2022-11-30,40.0,69.16,"$2,608.46",2,yearly,south,yes,USD,quick and friendly support since the last update on weekends,-4.67,no
+C101694,2023-09-17,10.0,66.19,$636.05,1,monthly,north,yes,USD,good price for the speed for my family since the last update,7.0,no
+C101701,2021-05-29,17.0,66.07,"$1,074.22",4,monthly,north,yes,USD,no problems with the service since the last update on weekends,-48.9,yes
+C101708,2021-10-15,9.0,79.82,$676.06,2,monthly,south,no,USD,billing error again this month since the last update in the office,99.6,yes
+C101715,2023-11-22,9.0,52.78,$504.12,3,monthly,west,no,USD,thinking about leaving for a cheaper provider in the evening since the last update,-79.73,yes
+C101722,2021-03-11,5.0,93.24,$508.09,1,yearly,west,yes,USD,slow connection and long outages in the office at home,-114.27,yes
+C101729,2022-12-14,58.0,60.09,"$3,548.24",1,monthly,south,no,USD,quick and friendly support at home in the office,-4.0,no
+C101736,2023-01-27,17.0,79.74,"$1,289.06",3,monthly,south,yes,USD,quick and friendly support at home in the evening,-0.71,no
+C101743,2022-07-13,3.0,60.38,$171.84,1,two-year,north,no,USD,slow connection and long outages for my family for my family,-7.83,no
+C101750,2022-03-18,23.0,57.56,"$1,374.13",0,monthly,west,yes,USD,thinking about leaving for a cheaper provider at home on weekends,2.58,no
+C101757,2024-02-12,22.0,98.58,"$2,263.88",2,monthly,west,yes,USD,no problems with the service on weekends for my family,-0.72,no
+C101764,2023-12-19,22.0,56.43,"$1,320.07",1,two-year,north,yes,USD,good price for the speed since the last update on weekends,-0.94,no
+C101771,2021-09-04,55.0,39.01,"$1,989.48",1,yearly,south,yes,USD,support never answered my request at home in the evening,6.0,no
+C101778,2023-02-12,21.0,49.15,$970.01,1,yearly,north,no,USD,slow connection and long outages in the evening for my family,0.32,no
+C101785,2021-08-03,22.0,56.29,"$1,198.98",0,monthly,north,yes,USD,good price for the speed for my family in the office,-2.55,no
+C101792,2021-06-26,12.0,100.79,"$1,192.17",1,yearly,west,yes,USD,everything works well so far on weekends at home,-3.75,no
+C101799,2023-12-10,9.0,65.72,$628.59,1,monthly,south,yes,USD,thinking about leaving for a cheaper provider on weekends in the office,-0.08,no
+C101806,2023-01-12,22.0,78.82,"$1,590.93",1,monthly,west,no,USD,good price for the speed in the evening at home,4.56,no
+C101813,2021-07-15,20.0,43.97,$844.00,2,monthly,south,yes,USD,,-2.22,no
+C101820,2021-11-06,10.0,68.35,$630.90,2,monthly,north,yes,USD,everything works well so far since the last update on weekends,-4.11,no
+C101827,2023-09-12,15.0,,"$1,179.11",1,two-year,north,yes,USD,good price for the speed at home for my family,3.97,no
+C101834,2023-09-13,23.0,94.43,"$2,263.37",3,yearly,south,no,USD,slow connection and long outages on weekends at home,104.37,yes
+C101841,2021-09-12,25.0,49.47,"$1,312.87",2,two-year,south,yes,USD,,0.07,no
+C101848,2021-08-29,14.0,72.86,$982.80,0,monthly,,yes,USD,quick and friendly support on weekends since the last update,8.76,no
+C101855,2023-09-07,2.0,67.45,$135.58,0,monthly,north,no,USD,quick and friendly support since the last update at home,-4.83,no
+C101862,2024-04-14,26.0,43.61,"$1,221.53",3,monthly,north,yes,USD,billing error again this month since the last update for my family,-107.75,yes
+C101869,2022-05-08,16.0,61.65,$891.77,2,monthly,north,yes,USD,support never answered my request at home for my family,-95.31,yes
+C101876,2024-03-21,10.0,57.26,$606.98,1,monthly,east,no,USD,quick and friendly support at home since the last update,-1.07,no
+C101883,2023-01-14,15.0,20.14,$318.27,0,monthly,east,no,USD,good price for the speed for my family for my family,2.59,no
+C101890,2024-02-06,8.0,72.78,$574.63,3,monthly,north,yes,USD,billing error again this month since the last update on weekends,76.2,yes
+C101897,2023-01-02,26.0,71.72,"$1,967.08",2,monthly,north,no,USD,everything works well so far on weekends since the last update,-5.06,no
+C101904,2022-11-26,16.0,54.1,$910.23,2,two-year,east,yes,USD,good price for the speed since the last update at home,3.61,no
+C101911,2022-04-22,4.0,37.91,$141.92,0,monthly,north,yes,USD,good price for the speed at home in the evening,3.4,no
+C101918,2023-12-22,28.0,88.64,"$2,714.17",1,yearly,south,no,USD,quick and friendly support since the last update in the office,-0.34,no
+C101925,2022-09-18,31.0,66.79,"$2,252.75",1,monthly,north,no,USD,quick and friendly support on weekends on weekends,10.31,no
+C101932,2021-05-24,19.0,80.3,"$1,451.34",2,monthly,west,no,USD,no problems with the service at home in the office,0.17,no
+C101939,2023-02-22,32.0,87.39,"$3,050.71",2,two-year,south,yes,USD,billing error again this month on weekends in the evening,-3.46,no
+C101946,2021-11-05,5.0,52.62,$265.49,0,monthly,south,yes,USD,slow connection and long outages in the evening in the office,1.92,no
+C101953,2021-06-16,51.0,76.62,"$3,915.56",3,monthly,north,yes,USD,good price for the speed on weekends since the last update,46.4,yes
+C101960,2021-02-07,28.0,57.66,"$1,703.10",0,monthly,south,yes,USD,good price for the speed at home in the office,6.59,no
+C101967,2024-01-08,45.0,60.87,"$2,966.62",2,monthly,east,no,USD,everything works well so far in the evening since the last update,4.24,no
+C101974,2021-07-03,5.0,60.46,$287.57,0,monthly,east,yes,USD,thinking about leaving for a cheaper provider in the office for my family,-1.48,no
+C101981,2023-09-19,14.0,61.98,$802.10,0,yearly,west,no,USD,slow connection and long outages on weekends since the last update,2.7,no
+C101988,2023-09-19,17.0,82.05,"$1,489.36",1,yearly,north,no,USD,,2.38,no
+C101995,2021-09-10,71.0,64.23,"$4,507.58",0,monthly,west,yes,USD,,8.14,no
+C102002,2022-10-12,22.0,59.23,"$1,316.40",0,monthly,east,no,USD,quick and friendly support in the evening in the office,-2.37,no
+C102009,2021-10-01,7.0,57.02,$397.47,2,monthly,south,yes,USD,support never answered my request in the office in the evening,-98.32,yes
+C102016,2023-01-22,32.0,68.14,"$2,345.38",2,yearly,west,no,USD,thinking about leaving for a cheaper provider for my family on weekends,-8.21,no
+C102023,2022-04-22,,45.89,"$1,162.87",1,monthly,west,yes,USD,good price for the speed on weekends since the last update,-1.05,no
+C102030,2023-09-19,12.0,52.95,$661.37,1,monthly,east,yes,USD,slow connection and long outages at home in the office,-111.9,yes
+C102037,2023-07-18,39.0,61.06,"$2,509.00",1,yearly,west,no,USD,good price for the speed since the last update in the evening,-0.55,no
+C102044,2022-10-05,49.0,51.81,"$2,286.27",0,monthly,east,yes,USD,thinking about leaving for a cheaper provider for my family for my family,1.86,no
+C102051,2022-09-16,18.0,59.87,"$1,090.71",2,yearly,,no,USD,thinking about leaving for a cheaper provider in the office in the office,112.37,yes
+C102058,2021-08-05,9.0,51.01,$468.65,2,two-year,north,no,USD,good price for the speed since the last update at home,-3.72,no
+C102065,2022-01-16,35.0,98.07,"$3,160.48",1,monthly,west,no,USD,slow connection and long outages on weekends in the evening,5.08,no
+C102072,2023-04-12,29.0,85.92,"$2,325.79",0,yearly,north,yes,USD,good price for the speed on weekends in the office,-0.66,no
+C102079,2023-07-15,17.0,70.1,"$1,088.64",4,monthly,south,yes,USD,good price for the speed in the office in the evening,1.12,no
+C102086,2022-02-16,11.0,61.03,$659.83,0,two-year,north,yes,USD,support never answered my request in the office at home,4.09,no
+C102093,2021-08-26,18.0,101.43,"$1,926.40",2,monthly,,yes,USD,slow connection and long outages at home at home,-5.21,no
+C102100,2022-01-08,31.0,67.81,"$1,995.09",2,monthly,east,yes,USD,thinking about leaving for a cheaper provider on weekends since the last update,107.86,yes
+C102107,2023-05-04,23.0,60.44,"$1,493.55",0,monthly,east,no,USD,everything works well so far in the office for my family,10.45,no
+C102114,2022-06-18,35.0,67.46,"$2,156.88",0,monthly,south,no,USD,everything works well so far in the evening at home,-0.49,no
+C102121,2023-06-27,70.0,67.51,"$4,578.99",1,monthly,east,yes,USD,support never answered my request in the office for my family,-4.13,no
+C102128,2021-07-16,29.0,87.39,"$2,398.52",0,two-year,south,no,USD,everything works well so far at home in the office,-0.88,no
+C102135,2021-05-06,,61.66,"$2,759.36",1,yearly,east,yes,USD,support never answered my request for my family in the evening,-2.2,no
+C102142,2023-01-14,23.0,99.79,"$2,142.29",0,yearly,west,no,USD,slow connection and long outages for my family in the evening,-4.9,no
+C102149,2022-11-18,80.0,,"$3,949.41",2,yearly,north,no,USD,everything works well so far in the office for my family,-1.52,no
+C102156,2022-11-29,22.0,74.49,"$1,644.80",2,monthly,east,no,USD,no problems with the service at home on weekends,0.08,no
+C102163,2022-12-17,57.0,43.97,"$2,391.07",1,two-year,west,no,USD,thinking about leaving for a cheaper provider since the last update at home,0.11,no
+C102170,2023-03-19,61.0,94.71,"$5,682.48",0,yearly,south,no,USD,thinking about leaving for a cheaper provider at home since the last update,2.38,no
+C102177,2024-03-14,20.0,56.05,"$1,038.28",1,monthly,,no,USD,no problems with the service in the evening in the office,-6.97,no
+C102184,2022-01-14,41.0,60.95,"$2,553.01",1,monthly,north,yes,USD,quick and friendly support at home in the office,-6.0,no
+C102191,2021-12-28,5.0,78.64,$406.32,1,monthly,south,yes,USD,everything works well so far in the office for my family,3.41,no
+C102198,2021-11-04,30.0,84.6,"$2,508.72",1,monthly,south,yes,USD,slow connection and long outages in the evening in the office,69.61,yes
+C102205,2022-07-09,5.0,41.99,$222.21,0,monthly,east,no,USD,no problems with the service at home since the last update,5.17,no
+C102212,2022-08-21,33.0,55.77,"$1,938.51",1,monthly,south,yes,USD,everything works well so far in the office since the last update,1.42,no
+C102219,2024-02-01,16.0,36.89,$610.87,1,two-year,west,no,USD,,-5.64,no
+C102226,2021-07-27,19.0,64.47,"$1,286.72",2,monthly,north,yes,USD,support never answered my request for my family in the office,-102.55,yes
+C102233,2021-06-09,10.0,60.18,$593.22,1,monthly,north,no,USD,good price for the speed on weekends on weekends,-4.0,no
+C102240,2023-09-09,27.0,55.72,"$1,400.83",0,monthly,north,no,USD,good price for the speed for my family since the last update,1.23,no
+C102247,2023-12-16,38.0,49.68,"$1,898.55",2,yearly,,no,USD,good price for the speed in the office at home,5.23,no
+C102254,2021-02-18,10.0,55.05,$546.29,0,yearly,north,yes,USD,good price for the speed on weekends on weekends,8.86,no
+C102261,2022-03-18,18.0,,$812.64,0,monthly,south,no,USD,good price for the speed on weekends since the last update,-0.12,no
+C102268,2022-11-10,27.0,71.52,"$2,006.69",0,two-year,east,yes,USD,everything works well so far in the evening for my family,3.04,no
+C102275,2022-02-20,14.0,89.29,"$1,236.08",1,monthly,north,no,USD,quick and friendly support in the evening at home,-64.67,yes
+C102282,2021-07-10,53.0,27.25,"$1,494.95",1,monthly,west,yes,USD,no problems with the service for my family on weekends,3.42,no
+C102289,2024-04-12,81.0,59.91,"$4,552.99",0,yearly,south,yes,USD,,-10.33,no
+C102296,2021-06-04,28.0,54.47,"$1,443.84",0,monthly,north,no,USD,,-1.44,no
+C102303,2022-04-17,21.0,70.86,"$1,367.31",0,two-year,east,no,USD,everything works well so far on weekends for my family,1.36,no
+C102310,2023-01-31,26.0,44.87,"$1,261.78",0,monthly,south,no,USD,good price for the speed for my family in the office,-45.29,yes
+C102317,2021-10-27,11.0,59.36,$677.79,2,monthly,north,yes,USD,quick and friendly support since the last update since the last update,-2.94,no
+C102324,2023-06-01,6.0,43.29,$249.81,4,yearly,east,no,USD,support never answered my request since the last update in the office,48.51,yes
+C102331,2021-09-09,12.0,74.54,$814.34,1,two-year,west,no,USD,good price for the speed on weekends since the last update,4.71,no
+C102338,2024-02-26,27.0,63.79,"$1,666.09",3,two-year,north,no,USD,no problems with the service on weekends at home,0.45,no
+C102345,2023-04-18,18.0,59.09,"$1,123.19",2,monthly,north,yes,USD,support never answered my request in the evening on weekends,-81.02,yes
+C102352,2024-03-12,11.0,68.66,$815.54,0,monthly,east,yes,USD,no problems with the service for my family at home,-42.8,yes
+C102359,2023-02-06,9.0,57.56,$483.49,0,monthly,north,yes,USD,everything works well so far in the evening since the last update,0.74,no
+C102366,2021-12-05,23.0,34.03,$849.13,5,yearly,east,yes,USD,everything works well so far on weekends in the evening,5.02,no
+C102373,2021-10-17,18.0,72.72,"$1,230.93",1,monthly,south,yes,USD,no problems with the service for my family in the office,6.33,no
+C102380,2022-12-20,38.0,67.19,"$2,315.82",1,yearly,south,yes,USD,,-1.77,no
+C102387,2022-08-21,9.0,59.23,$493.89,2,yearly,north,no,USD,everything works well so far in the evening for my family,-3.66,no
+C102394,2024-01-22,106.0,79.73,"$7,637.56",2,monthly,north,no,USD,,-3.09,no
+C102401,2021-12-13,21.0,,"$1,671.24",1,monthly,west,yes,USD,everything works well so far at home in the evening,4.21,no
+C102408,2021-11-25,84.0,42.34,"$3,748.56",3,monthly,east,yes,USD,slow connection and long outages in the evening on weekends,1.08,no
+C102415,2023-10-05,17.0,47.94,$811.51,2,two-year,west,no,USD,quick and friendly support at home in the evening,1.39,no
+C102422,2023-07-25,33.0,89.85,"$3,138.39",0,monthly,north,no,USD,everything works well so far since the last update in the office,2.15,no
+C102429,2022-03-09,15.0,87.54,"$1,206.15",1,yearly,west,no,USD,billing error again this month in the office on weekends,1.71,no
+C102436,2022-09-17,70.0,48.71,"$3,579.15",0,two-year,east,yes,USD,everything works well so far in the evening since the last update,-0.34,no
+C102443,2023-01-12,38.0,40.75,"$1,435.89",2,monthly,north,yes,USD,everything works well so far at home since the last update,-4.11,no
+C102450,2023-10-15,13.0,50.52,$633.47,3,two-year,east,no,USD,billing error again this month on weekends for my family,50.94,yes
+C102457,2024-01-05,20.0,53.03,"$1,152.74",0,monthly,west,yes,USD,,0.67,no
+C102464,2022-07-25,38.0,33.49,"$1,331.27",1,monthly,south,yes,USD,quick and friendly support in the evening for my family,1.78,no
+C102471,2021-10-17,4.0,62.56,$261.77,0,monthly,south,no,USD,everything works well so far on weekends in the office,-1.35,no
+C102478,2021-04-12,12.0,38.96,$481.14,1,yearly,,yes,USD,no problems with the service on weekends in the office,-1.54,no
+C102485,2024-02-20,14.0,40.21,$548.06,1,monthly,south,yes,USD,billing error again this month in the office on weekends,5.78,no
+C102492,2023-07-10,2.0,,$160.99,3,yearly,west,yes,USD,quick and friendly support at home for my family,-1.75,no
+C102499,2022-08-09,28.0,49.7,"$1,372.18",0,monthly,east,no,USD,quick and friendly support since the last update on weekends,1.08,no
+C102506,2023-09-09,81.0,60.71,"$5,203.25",0,yearly,north,yes,USD,good price for the speed in the office at home,-1.14,no
+C102513,2023-02-11,4.0,73.32,$303.50,1,monthly,north,no,USD,support never answered my request for my family in the evening,94.4,yes
+C102520,2022-09-27,8.0,76.64,$660.86,1,yearly,north,yes,USD,quick and friendly support since the last update since the last update,-6.06,no
+C102527,2021-11-26,25.0,55.93,"$1,492.45",0,yearly,north,yes,USD,support never answered my request since the last update on weekends,-2.04,no
+C102534,2021-08-03,30.0,62.79,"$2,011.45",1,monthly,south,yes,USD,billing error again this month in the evening for my family,-3.2,no
+C102541,2023-04-17,29.0,47.14,"$1,256.27",1,monthly,west,yes,USD,thinking about leaving for a cheaper provider in the evening in the office,3.64,no
+C102548,2021-06-13,18.0,93.45,"$1,520.92",3,yearly,east,no,USD,good price for the speed in the office on weekends,-4.54,no
+C102555,2023-05-22,15.0,73.7,"$1,079.45",1,two-year,south,yes,USD,,-1.52,no
+C102562,2022-04-13,4.0,42.14,$183.56,2,monthly,east,no,USD,billing error again this month at home in the evening,-104.13,yes
+C102569,2022-12-15,75.0,62.07,"$4,754.15",1,monthly,west,no,USD,,-0.3,no
+C102576,2021-02-06,56.0,74.84,"$4,256.62",0,yearly,north,yes,USD,good price for the speed in the evening in the office,2.2,no
+C102583,2023-11-05,13.0,70.63,$977.93,1,monthly,south,yes,USD,no problems with the service since the last update since the last update,3.59,no
+C102590,2023-03-04,22.0,94.93,"$2,144.36",1,two-year,west,yes,USD,quick and friendly support on weekends in the evening,-6.63,no
+C102597,2022-07-23,,86.7,"$1,439.63",3,yearly,north,yes,USD,good price for the speed at home for my family,-1.52,no
+C102604,2022-09-23,16.0,52.29,$832.25,0,monthly,east,no,USD,no problems with the service for my family in the office,-3.77,no
+C102611,2021-01-22,9.0,,$583.43,1,two-year,south,yes,USD,quick and friendly support in the office at home,5.69,no
+C102618,2023-10-21,94.0,38.93,"$3,883.63",1,monthly,south,no,USD,good price for the speed for my family in the evening,-0.31,no
+C102625,2024-01-05,19.0,66.49,"$1,152.55",0,yearly,north,yes,USD,slow connection and long outages for my family in the office,2.2,no
+C102632,2024-03-07,39.0,64.72,"$2,775.86",2,two-year,east,yes,USD,no problems with the service in the evening since the last update,7.12,no
+C102639,2022-11-16,20.0,110.66,"$2,222.52",0,yearly,north,yes,USD,no problems with the service since the last update at home,-1.29,no
+C102646,2023-12-16,29.0,63.76,"$1,771.17",1,two-year,east,no,USD,everything works well so far in the evening since the last update,0.47,no
+C102653,2023-01-11,64.0,,"$1,534.87",2,monthly,north,yes,USD,everything works well so far on weekends on weekends,1.84,no
+C102660,2024-04-17,25.0,49.9,"$1,358.03",2,monthly,south,no,USD,everything works well so far for my family since the last update,-0.93,no
+C102667,2022-12-23,62.0,64.02,"$4,283.77",1,yearly,south,yes,USD,,5.3,no
+C102674,2022-02-18,13.0,39.39,$497.26,2,monthly,,yes,USD,quick and friendly support at home at home,3.51,no
+C102681,2021-02-22,37.0,46.39,"$1,763.64",3,yearly,south,no,USD,thinking about leaving for a cheaper provider since the last update at home,4.26,no
+C102688,2021-05-21,59.0,55.42,"$2,989.80",1,monthly,north,no,USD,no problems with the service in the office on weekends,0.36,no
+C102695,2021-12-15,40.0,68.15,"$2,885.35",2,yearly,south,no,USD,thinking about leaving for a cheaper provider for my family for my family,-1.24,no
+C102702,2023-05-04,13.0,59.02,$702.09,0,yearly,west,yes,USD,,-1.28,no
+C102709,2021-04-21,17.0,45.99,$815.67,1,yearly,west,yes,USD,support never answered my request in the evening since the last update,-1.32,no
+C102716,2021-07-08,13.0,76.18,$954.09,2,two-year,north,no,USD,,-95.05,yes
+C102723,2023-02-22,29.0,52.29,"$1,410.90",0,yearly,west,yes,USD,,1.64,no
+C102730,2023-05-21,20.0,53.01,$984.71,1,two-year,west,yes,USD,no problems with the service at home on weekends,3.48,no
+C102737,2023-10-26,,37.17,$488.19,1,monthly,east,no,USD,no problems with the service at home at home,0.12,no
+C102744,2023-04-02,8.0,47.85,$361.53,1,monthly,west,yes,USD,quick and friendly support in the office in the evening,-1.86,no
+C102751,2023-03-07,14.0,73.73,"$1,025.98",2,yearly,north,no,USD,no problems with the service for my family in the evening,0.31,no
+C102758,2022-04-07,22.0,32.88,$673.60,3,monthly,north,no,USD,good price for the speed at home for my family,86.53,yes
+C102765,2023-09-07,38.0,60.72,"$2,302.89",1,two-year,east,yes,USD,everything works well so far in the office since the last update,1.49,no
+C102772,2023-02-13,30.0,74.92,"$2,391.53",2,monthly,east,yes,USD,good price for the speed on weekends on weekends,7.49,no
+C102779,2022-02-07,37.0,55.21,"$1,940.27",0,yearly,east,yes,USD,,-3.33,no
+C102786,2021-08-07,54.0,66.32,"$3,734.68",1,monthly,north,yes,USD,quick and friendly support in the evening on weekends,1.64,no
+C102793,2021-02-10,31.0,41.9,"$1,261.37",2,yearly,,yes,USD,slow connection and long outages for my family since the last update,2.97,no
+C102800,2024-02-15,6.0,85.59,$474.98,4,two-year,east,yes,USD,no problems with the service since the last update on weekends,-73.29,yes
+C102807,2022-05-10,19.0,81.82,"$1,651.70",1,two-year,north,yes,USD,slow connection and long outages at home in the office,-0.8,no
+C102814,2024-01-08,6.0,,$385.03,1,monthly,south,yes,USD,quick and friendly support since the last update in the evening,-4.01,no
+C102821,2021-07-25,25.0,30.41,$781.37,1,monthly,north,yes,USD,,-2.26,no
+C102828,2021-06-20,4.0,43.17,$188.30,4,monthly,,no,USD,no problems with the service in the office on weekends,-46.79,yes
+C102835,2022-01-05,22.0,79.58,"$1,828.76",1,monthly,south,yes,USD,slow connection and long outages in the office at home,-68.66,yes
+C102842,2021-09-01,,92.84,"$2,242.40",0,monthly,west,yes,USD,no problems with the service in the office in the evening,-2.51,no
+C102849,2021-10-17,35.0,67.34,"$2,411.19",3,two-year,south,no,USD,support never answered my request for my family on weekends,2.07,no
+C102856,2021-04-04,23.0,84.45,"$2,039.09",2,two-year,east,no,USD,no problems with the service for my family in the office,2.27,no
+C102863,2021-08-08,108.0,51.06,"$5,200.93",2,monthly,west,no,USD,slow connection and long outages for my family at home,4.25,no
+C102870,2021-06-15,16.0,58.59,"$1,022.73",6,yearly,north,no,USD,everything works well so far in the evening at home,1.15,no
+C102877,2023-04-09,41.0,62.02,"$2,403.95",1,two-year,south,yes,USD,billing error again this month since the last update in the evening,1.95,no
+C102884,2023-10-29,16.0,69.62,"$1,010.83",2,monthly,south,no,USD,good price for the speed at home on weekends,3.79,no
+C102891,2022-12-22,10.0,34.48,$347.03,0,yearly,east,yes,USD,,-4.57,no
+C102898,2022-10-13,16.0,78.93,"$1,256.35",3,yearly,north,yes,USD,quick and friendly support on weekends since the last update,0.34,no
+C102905,2023-09-18,6.0,85.81,$479.34,1,two-year,west,no,USD,no problems with the service in the evening at home,-7.0,no
+C102912,2023-12-06,26.0,41.32,"$1,070.72",0,monthly,north,no,USD,quick and friendly support since the last update at home,-7.84,no
+C102919,2024-03-30,4.0,37.6,$143.54,0,two-year,east,yes,USD,,-3.18,no
+C102926,2024-01-07,,68.31,"$2,976.21",1,two-year,east,yes,USD,quick and friendly support on weekends in the office,-6.09,no
+C102933,2021-10-16,22.0,,"$1,102.96",1,monthly,north,no,USD,support never answered my request for my family in the evening,2.21,no
+C102940,2022-07-21,37.0,19.33,$718.72,1,yearly,south,no,USD,no problems with the service for my family since the last update,4.18,no
+C102947,2024-02-03,8.0,76.55,$568.80,2,monthly,south,yes,USD,good price for the speed in the evening since the last update,-1.09,no
+C102954,2024-02-27,61.0,64.8,"$4,305.89",3,yearly,east,yes,USD,support never answered my request in the evening in the office,-0.41,no
+C102961,2023-07-14,,53.42,"$2,590.02",3,yearly,west,yes,USD,slow connection and long outages for my family since the last update,-0.8,no
+C102968,2023-08-03,45.0,100.04,"$4,577.13",0,yearly,east,no,USD,slow connection and long outages in the office at home,-0.91,no
+C102975,2022-11-10,21.0,64.5,"$1,429.41",1,two-year,north,yes,USD,no problems with the service in the evening on weekends,0.7,no
+C102982,2024-03-09,40.0,48.44,"$1,945.44",0,monthly,south,no,USD,slow connection and long outages since the last update in the office,1.57,no
+C102989,2024-03-16,22.0,63.82,"$1,353.50",0,monthly,north,yes,USD,everything works well so far since the last update since the last update,-1.72,no
+C102996,2023-05-28,,43.28,"$2,359.57",2,yearly,south,yes,USD,everything works well so far in the office in the evening,-3.03,no
+C103003,2022-09-10,4.0,48.29,$201.56,1,monthly,east,no,USD,no problems with the service on weekends in the evening,-1.96,no
+C103010,2021-01-23,24.0,68.95,"$1,535.21",4,monthly,west,no,USD,thinking about leaving for a cheaper provider at home at home,-54.56,yes
+C103017,2021-02-06,56.0,52.02,"$2,770.59",0,monthly,west,no,USD,quick and friendly support in the evening since the last update,-1.55,no
+C103024,2021-04-24,41.0,53.88,"$2,069.07",2,yearly,west,yes,USD,good price for the speed for my family since the last update,6.01,no
+C103031,2021-06-02,43.0,92.04,"$3,579.94",3,monthly,west,yes,USD,,-0.83,no
+C103038,2021-12-15,40.0,77.47,"$3,173.89",2,yearly,east,yes,USD,good price for the speed for my family since the last update,5.67,no
+C103045,2022-01-14,26.0,76.45,"$2,186.05",0,yearly,east,yes,USD,quick and friendly support for my family at home,-4.68,no
+C103052,2021-11-26,10.0,71.52,$682.67,3,yearly,west,yes,USD,quick and friendly support in the office in the evening,-2.66,no
+C103059,2023-04-19,33.0,70.72,"$2,538.07",0,yearly,east,no,USD,billing error again this month since the last update in the evening,2.07,no
+C103066,2021-10-15,16.0,88.22,"$1,379.13",2,two-year,south,yes,USD,quick and friendly support in the office in the evening,2.12,no
+C103073,2022-11-14,19.0,61.65,"$1,268.15",1,monthly,south,no,USD,slow connection and long outages since the last update since the last update,-0.49,no
+C103080,2023-08-02,21.0,95.4,"$1,840.80",1,monthly,west,no,USD,good price for the speed in the evening on weekends,-75.35,yes
+C103087,2023-04-03,23.0,44.87,$994.35,1,yearly,north,yes,USD,everything works well so far in the evening at home,0.43,no
+C103094,2021-03-15,10.0,57.41,$613.90,1,yearly,south,yes,USD,slow connection and long outages on weekends at home,1.31,no
+C103101,2021-01-26,38.0,37.19,"$1,528.72",1,yearly,east,yes,USD,good price for the speed for my family in the evening,-2.16,no
+C103108,2022-10-12,27.0,55.81,"$1,597.98",0,yearly,east,yes,USD,slow connection and long outages on weekends for my family,6.82,no
+C103115,2021-10-28,50.0,71.33,"$3,696.45",1,monthly,north,yes,USD,no problems with the service in the office on weekends,3.59,no
+C103122,2021-01-13,82.0,88.12,"$6,951.88",2,monthly,east,no,USD,billing error again this month on weekends in the evening,-119.95,yes
+C103129,2022-10-31,39.0,,"$2,141.68",0,yearly,west,no,USD,quick and friendly support in the office in the evening,-6.46,no
+C103136,2021-08-04,25.0,62.1,"$1,575.37",3,yearly,south,yes,USD,no problems with the service since the last update in the evening,1.6,no
+C103143,2023-02-28,7.0,55.53,$413.52,2,monthly,north,yes,USD,quick and friendly support since the last update in the office,-113.11,yes
+C103150,2022-11-26,22.0,48.71,"$1,049.88",0,monthly,east,no,USD,quick and friendly support for my family since the last update,1.72,no
+C103157,2022-06-06,27.0,40.59,"$1,191.86",1,monthly,,yes,USD,quick and friendly support in the office on weekends,3.82,no
+C103164,2022-07-19,29.0,63.09,"$1,874.50",0,monthly,south,yes,USD,billing error again this month since the last update in the office,-2.88,no
+C103171,2021-09-22,24.0,30.82,$770.96,2,monthly,west,no,USD,everything works well so far since the last update since the last update,1.01,no
+C103178,2021-06-04,15.0,63.99,$891.26,1,monthly,south,no,USD,slow connection and long outages for my family since the last update,-100.67,yes
+C103185,2022-01-10,44.0,62.38,"$2,697.52",2,monthly,north,no,USD,,0.79,no
+C103192,2021-10-11,26.0,50.16,"$1,199.00",1,monthly,west,yes,USD,no problems with the service in the evening in the office,-1.19,no
+C103199,2023-07-06,48.0,43.8,"$2,041.10",0,monthly,east,no,USD,everything works well so far at home at home,-4.13,no
+C103206,2023-08-26,13.0,37.08,$488.58,1,monthly,east,yes,USD,support never answered my request for my family at home,-2.56,no
+C103213,2023-05-15,29.0,95.68,"$2,658.44",0,monthly,north,yes,USD,everything works well so far at home in the evening,-4.97,no
+C103220,2022-03-12,52.0,37.84,"$1,773.44",1,monthly,east,yes,USD,,4.11,no
+C103227,2021-10-27,52.0,90.04,"$4,617.32",1,yearly,west,yes,USD,no problems with the service in the office on weekends,0.55,no
+C103234,2024-03-19,9.0,72.8,$689.06,1,two-year,west,yes,USD,good price for the speed on weekends at home,-4.75,no
+C103241,2024-02-18,22.0,55.45,"$1,190.47",1,monthly,north,yes,USD,good price for the speed since the last update in the evening,0.11,no
+C103248,2023-09-19,,41.17,$738.71,4,monthly,north,no,USD,billing error again this month in the office on weekends,-5.05,no
+C103255,2021-02-25,52.0,80.76,"$4,105.57",2,monthly,east,no,USD,slow connection and long outages in the office in the office,-13.07,no
+C103262,2022-11-06,31.0,93.13,"$2,915.70",1,yearly,west,yes,USD,,93.92,yes
+C103269,2021-10-12,14.0,45.19,$607.67,1,monthly,west,yes,USD,good price for the speed for my family in the evening,4.84,no
+C103276,2021-05-11,23.0,,"$1,194.60",0,yearly,north,no,USD,support never answered my request since the last update in the evening,-5.79,no
+C103283,2022-06-13,16.0,80.93,"$1,367.79",0,yearly,south,yes,USD,thinking about leaving for a cheaper provider at home at home,-2.75,no
+C103290,2024-01-24,24.0,68.04,"$1,637.28",1,yearly,east,yes,USD,good price for the speed in the office on weekends,0.96,no
+C103297,2023-08-27,16.0,98.0,"$1,660.27",1,two-year,north,no,USD,everything works well so far in the evening since the last update,-1.41,no
+C103304,2021-12-29,27.0,51.74,"$1,476.53",1,monthly,south,yes,USD,thinking about leaving for a cheaper provider on weekends on weekends,-3.31,no
+C103311,2022-11-13,52.0,71.76,"$3,939.50",1,monthly,north,yes,USD,quick and friendly support in the evening since the last update,-1.94,no
+C103318,2024-02-21,93.0,39.48,"$3,584.05",1,monthly,south,no,USD,support never answered my request on weekends in the evening,-0.84,no
+C103325,2023-03-25,41.0,99.73,"$3,920.09",2,monthly,north,yes,USD,quick and friendly support for my family in the office,79.83,yes
+C103332,2022-04-16,,48.85,"$3,508.92",1,yearly,east,yes,USD,billing error again this month in the office on weekends,0.97,no
+C103339,2024-02-19,38.0,22.26,$840.51,1,monthly,west,no,USD,thinking about leaving for a cheaper provider since the last update on weekends,45.73,yes
+C103346,2022-08-07,39.0,59.74,"$2,377.99",2,monthly,north,no,USD,quick and friendly support in the evening on weekends,-2.93,no
+C103353,2022-03-20,33.0,,"$2,105.22",0,monthly,east,no,USD,everything works well so far at home since the last update,0.22,no
+C103360,2023-02-17,22.0,96.48,"$2,333.91",1,monthly,east,yes,USD,good price for the speed in the evening since the last update,-6.54,no
+C103367,2021-08-09,2.0,55.9,$116.93,1,monthly,west,yes,USD,no problems with the service in the office on weekends,5.92,no
+C103374,2021-03-25,9.0,61.77,$563.43,1,monthly,north,yes,USD,,-6.86,no
+C103381,2022-05-10,19.0,72.68,"$1,322.50",1,two-year,east,yes,USD,support never answered my request at home at home,-0.21,no
+C103388,2021-04-21,31.0,90.55,"$2,853.83",0,monthly,west,yes,USD,quick and friendly support for my family for my family,1.48,no
+C103395,2022-11-11,10.0,60.86,$582.30,1,yearly,east,yes,USD,billing error again this month in the office in the evening,1.78,no
+C103402,2023-06-30,23.0,80.71,"$1,993.81",1,monthly,east,yes,USD,,1.16,no
+C103409,2021-06-14,21.0,71.33,"$1,416.30",0,monthly,north,yes,USD,quick and friendly support for my family at home,5.18,no
+C103416,2021-05-25,21.0,56.67,"$1,168.59",1,monthly,west,yes,USD,quick and friendly support in the evening at home,-4.39,no
+C103423,2021-02-19,24.0,63.4,"$1,437.75",1,monthly,north,no,USD,,-0.16,no
+C103430,2021-03-12,35.0,62.52,"$2,064.73",0,yearly,west,no,USD,everything works well so far on weekends in the office,0.7,no
+C103437,2023-05-25,18.0,45.51,$862.49,1,monthly,west,yes,USD,everything works well so far for my family in the office,-1.87,no
+C103444,2022-12-22,21.0,83.85,"$1,656.11",1,monthly,east,no,USD,good price for the speed at home in the office,-2.26,no
+C103451,2024-04-04,11.0,37.06,$393.10,1,two-year,,yes,USD,everything works well so far in the evening in the office,5.27,no
+C103458,2021-07-10,17.0,83.08,"$1,283.46",2,two-year,south,yes,USD,no problems with the service for my family in the office,-2.74,no
+C103465,2024-01-26,11.0,79.18,$942.54,0,monthly,south,yes,USD,quick and friendly support on weekends since the last update,-1.8,no
+C103472,2023-07-26,31.0,60.33,"$2,019.32",1,monthly,east,no,USD,slow connection and long outages at home in the evening,-0.99,no
+C103479,2022-03-31,82.0,48.22,"$3,855.84",0,yearly,west,no,USD,billing error again this month on weekends in the evening,-0.74,no
+C103486,2023-01-29,72.0,57.92,"$4,520.59",0,monthly,east,no,USD,no problems with the service in the evening in the evening,0.76,no
+C103493,2022-07-02,13.0,70.51,$866.90,3,monthly,east,yes,USD,everything works well so far in the office in the evening,-98.85,yes
+C103500,2021-02-05,32.0,75.38,"$2,292.94",2,monthly,north,no,USD,good price for the speed at home on weekends,1.6,no
+C103507,2023-09-25,,67.16,"$1,629.92",4,yearly,south,yes,USD,no problems with the service on weekends in the office,-99.82,yes
+C103514,2021-03-29,4.0,79.86,$301.36,0,monthly,north,no,USD,everything works well so far at home at home,2.03,no
+C103521,2024-03-30,2.0,,$112.39,0,two-year,north,no,USD,slow connection and long outages in the evening on weekends,5.59,no
+C103528,2023-10-29,13.0,66.22,$941.87,3,monthly,east,no,USD,quick and friendly support at home since the last update,-3.27,no
+C103535,2022-03-07,20.0,33.77,$624.41,0,monthly,east,yes,USD,quick and friendly support since the last update at home,118.55,yes
+C103542,2024-02-02,6.0,75.75,$449.75,1,monthly,north,yes,USD,good price for the speed in the office since the last update,-1.69,no
+C103549,2024-02-20,9.0,64.76,$574.01,0,two-year,west,yes,USD,good price for the speed for my family in the office,2.76,no
+C103556,2021-05-22,10.0,54.52,$598.50,0,yearly,west,no,USD,support never answered my request on weekends for my family,0.74,no
+C103563,2023-04-22,9.0,82.91,$818.73,2,monthly,west,no,USD,quick and friendly support for my family in the office,-1.08,no
+C103570,2021-10-15,6.0,74.45,$407.54,1,monthly,east,no,USD,quick and friendly support at home for my family,-7.74,no
+C103577,2021-06-29,18.0,15.0,$294.57,2,monthly,south,yes,USD,everything works well so far for my family at home,6.54,no
+C103584,2021-09-23,35.0,62.72,"$2,259.60",2,yearly,east,yes,USD,thinking about leaving for a cheaper provider on weekends at home,-2.92,no
+C103591,2022-06-28,27.0,35.81,$961.37,3,monthly,north,yes,USD,no problems with the service for my family in the office,-3.05,no
+C103598,2022-10-05,10.0,81.2,$801.67,0,two-year,east,no,USD,good price for the speed at home for my family,4.34,no
+C103605,2021-01-07,19.0,106.8,"$2,173.48",2,monthly,south,no,USD,no problems with the service in the office in the evening,104.68,yes
+C103612,2023-02-27,23.0,52.67,"$1,121.41",1,yearly,north,yes,USD,thinking about leaving for a cheaper provider since the last update since the last update,7.69,no
+C103619,2022-05-07,3.0,63.34,$186.15,1,monthly,north,yes,USD,support never answered my request since the last update in the evening,-43.65,yes
+C103626,2023-07-02,43.0,57.48,"$2,273.95",3,yearly,north,no,USD,quick and friendly support for my family on weekends,2.92,no
+C103633,2022-09-23,12.0,68.31,$802.86,1,monthly,west,yes,USD,everything works well so far at home on weekends,-102.75,yes
+C103640,2022-09-02,6.0,73.6,$468.12,2,monthly,south,yes,USD,thinking about leaving for a cheaper provider at home on weekends,110.61,yes
+C103647,2023-08-19,101.0,85.17,"$9,174.01",0,monthly,south,yes,USD,no problems with the service at home in the office,-5.16,no
+C103654,2021-03-15,8.0,44.23,$328.46,3,yearly,south,no,USD,slow connection and long outages for my family in the office,-116.84,yes
+C103661,2022-02-04,17.0,90.29,"$1,457.82",3,monthly,west,yes,USD,slow connection and long outages in the evening on weekends,-78.22,yes
+C103668,2023-04-05,11.0,45.23,$517.50,3,monthly,north,yes,USD,no problems with the service for my family at home,-1.79,no
+C103675,2023-02-22,43.0,66.99,"$2,691.88",3,two-year,north,no,USD,billing error again this month for my family since the last update,1.11,no
+C103682,2021-10-30,17.0,82.85,"$1,281.55",0,monthly,east,yes,USD,quick and friendly support since the last update since the last update,-5.73,no
+C103689,2023-03-10,5.0,74.84,$401.72,2,monthly,,no,USD,quick and friendly support on weekends in the office,3.69,no
+C103696,2022-04-03,2.0,45.11,$81.63,1,monthly,east,yes,USD,,5.22,no
+C103703,2022-09-24,14.0,49.37,$745.23,2,yearly,south,yes,USD,no problems with the service since the last update for my family,-5.07,no
+C103710,2023-11-12,76.0,53.68,"$4,160.46",1,two-year,,yes,USD,quick and friendly support for my family at home,0.67,no
+C103717,2023-01-09,8.0,61.08,$478.42,1,monthly,west,yes,USD,thinking about leaving for a cheaper provider in the evening on weekends,6.25,no
+C103724,2023-03-28,51.0,82.65,"$4,046.69",1,monthly,west,no,USD,quick and friendly support in the office for my family,1.76,no
+C103731,2022-07-09,10.0,38.75,$379.17,0,monthly,east,no,USD,thinking about leaving for a cheaper provider at home for my family,-4.02,no
+C103738,2022-12-26,19.0,70.4,"$1,443.78",1,monthly,south,yes,USD,quick and friendly support on weekends in the evening,-3.85,no
+C103745,2023-01-06,26.0,72.98,"$1,927.61",3,monthly,west,yes,USD,support never answered my request for my family since the last update,71.57,yes
+C103752,2021-06-03,20.0,72.05,"$1,338.67",1,monthly,east,yes,USD,no problems with the service in the evening since the last update,7.39,no
+C103759,2022-07-10,2.0,70.39,$142.53,1,monthly,north,no,USD,thinking about leaving for a cheaper provider since the last update at home,-105.1,yes
+C103766,2021-11-29,13.0,89.33,"$1,117.65",1,two-year,,no,USD,good price for the speed on weekends in the office,0.24,no
+C103773,2024-01-03,28.0,70.78,"$2,141.23",1,monthly,north,yes,USD,good price for the speed on weekends on weekends,-3.0,no
+C103780,2021-12-27,14.0,77.43,"$1,010.22",1,monthly,east,yes,USD,billing error again this month since the last update at home,112.64,yes
+C103787,2021-05-19,30.0,72.14,"$2,162.13",1,monthly,south,yes,USD,thinking about leaving for a cheaper provider in the office on weekends,1.31,no
+C103794,2023-12-24,6.0,94.28,$511.78,0,monthly,north,yes,USD,good price for the speed at home since the last update,-109.1,yes
+C103801,2023-11-06,8.0,27.8,$211.89,2,yearly,west,yes,USD,support never answered my request since the last update for my family,45.16,yes
+C103808,2023-10-22,20.0,85.08,"$1,772.64",3,monthly,east,yes,USD,,46.38,yes
+C103815,2023-06-17,20.0,57.3,"$1,172.12",1,monthly,west,yes,USD,support never answered my request at home in the office,-0.55,no
+C103822,2022-07-12,,56.95,"$2,468.88",2,yearly,south,no,USD,quick and friendly support since the last update since the last update,-0.64,no
+C103829,2021-01-17,16.0,44.55,$663.69,4,monthly,east,no,USD,no problems with the service in the office in the evening,60.73,yes
+C103836,2022-04-02,22.0,28.36,$619.54,2,monthly,west,no,USD,no problems with the service in the evening on weekends,0.13,no
+C103843,2023-05-16,20.0,,"$1,014.96",2,two-year,east,no,USD,everything works well so far since the last update since the last update,-0.72,no
+C103850,2022-01-21,,49.63,"$1,598.84",0,monthly,south,yes,USD,quick and friendly support at home at home,3.85,no
+C103857,2022-03-15,,70.9,"$1,958.85",0,yearly,north,yes,USD,support never answered my request in the evening in the office,-4.03,no
+C103864,2024-01-24,21.0,35.5,$808.72,1,monthly,south,yes,USD,everything works well so far at home at home,3.05,no
+C103871,2022-09-04,40.0,87.77,"$3,501.70",2,yearly,west,yes,USD,good price for the speed in the office in the office,4.17,no
+C103878,2021-11-17,57.0,66.89,"$3,842.75",1,monthly,south,yes,USD,quick and friendly support since the last update at home,2.71,no
+C103885,2022-09-17,12.0,57.54,$672.30,0,monthly,east,yes,USD,everything works well so far in the evening for my family,-0.63,no
+C103892,2023-12-03,13.0,49.23,$627.01,3,two-year,east,yes,USD,good price for the speed in the evening in the evening,0.05,no
+C103899,2023-06-05,13.0,47.83,$668.25,2,two-year,east,yes,USD,,-6.74,no
+C103906,2022-10-05,12.0,41.66,$525.84,0,monthly,south,no,USD,slow connection and long outages for my family in the office,-0.44,no
+C103913,2022-08-10,12.0,52.2,$612.34,1,yearly,west,no,USD,,1.23,no
+C103920,2023-07-27,23.0,62.11,"$1,518.96",0,monthly,south,no,USD,quick and friendly support in the office in the office,3.52,no
+C103927,2023-02-05,37.0,58.81,"$2,123.16",0,monthly,north,yes,USD,billing error again this month on weekends on weekends,0.64,no
+C103934,2023-10-14,12.0,36.54,$401.69,1,monthly,west,yes,USD,,-1.47,no
+C103941,2021-09-24,30.0,57.22,"$1,623.44",1,yearly,east,no,USD,no problems with the service in the office in the evening,-3.25,no
+C103948,2022-12-23,15.0,45.92,$678.38,2,yearly,north,yes,USD,quick and friendly support on weekends for my family,-0.1,no
+C103955,2021-03-29,102.0,,"$6,541.51",3,yearly,east,no,USD,good price for the speed for my family in the office,0.61,no
+C103962,2023-02-03,26.0,95.56,"$2,323.26",0,yearly,south,no,USD,good price for the speed in the office since the last update,4.87,no
+C103969,2023-03-16,36.0,73.25,"$2,744.51",0,monthly,west,no,USD,quick and friendly support at home on weekends,0.11,no
+C103976,2021-07-20,9.0,56.36,$480.71,3,monthly,west,no,USD,slow connection and long outages in the evening for my family,52.04,yes
+C103983,2024-04-04,10.0,,$337.33,0,monthly,north,yes,USD,billing error again this month in the office in the office,-0.35,no
+C103990,2023-04-25,25.0,36.53,$918.19,1,monthly,north,yes,USD,thinking about leaving for a cheaper provider for my family since the last update,-1.84,no
+C103997,2021-04-07,11.0,31.64,$358.33,2,two-year,east,no,USD,quick and friendly support in the evening in the office,-0.85,no
+C104004,2024-02-20,20.0,75.07,"$1,619.34",2,monthly,,yes,USD,no problems with the service for my family for my family,-8.67,no
+C104011,2024-01-01,48.0,48.23,"$2,412.89",1,yearly,west,yes,USD,no problems with the service in the evening in the evening,-6.23,no
+C104018,2021-01-29,11.0,,$710.39,1,two-year,east,yes,USD,support never answered my request in the evening at home,-4.66,no
+C104025,2022-04-10,10.0,50.8,$526.56,1,two-year,east,yes,USD,no problems with the service at home on weekends,1.92,no
+C104032,2023-03-03,,63.64,"$1,532.49",0,yearly,west,yes,USD,slow connection and long outages since the last update at home,-0.23,no
+C104039,2023-02-26,17.0,87.23,"$1,629.14",2,yearly,north,no,USD,good price for the speed for my family at home,0.66,no
+C104046,2022-08-30,34.0,49.67,"$1,795.69",2,monthly,south,yes,USD,good price for the speed for my family since the last update,4.68,no
+C104053,2021-11-19,19.0,55.86,$988.63,1,yearly,west,no,USD,quick and friendly support on weekends on weekends,-4.05,no
+C104060,2024-02-08,8.0,47.49,$353.68,1,monthly,east,yes,USD,no problems with the service on weekends since the last update,4.6,no
+C104067,2023-04-13,2.0,77.74,$153.49,0,yearly,north,yes,USD,good price for the speed for my family at home,1.59,no
+C104074,2021-09-12,28.0,43.54,"$1,322.07",1,monthly,north,no,USD,everything works well so far in the evening in the office,-2.75,no
+C104081,2022-06-11,12.0,41.61,$463.67,2,two-year,north,yes,USD,no problems with the service for my family at home,-69.25,yes
+C104088,2021-02-02,23.0,37.02,$806.94,0,monthly,south,yes,USD,no problems with the service in the office since the last update,-5.57,no
+C104095,2023-08-15,3.0,36.65,$120.94,0,yearly,west,yes,USD,,-4.39,no
+C104102,2021-01-16,11.0,70.48,$813.65,1,two-year,south,no,USD,slow connection and long outages since the last update on weekends,87.47,yes
+C104109,2021-12-02,28.0,108.24,"$3,057.54",1,monthly,east,no,USD,billing error again this month in the evening at home,-99.13,yes
+C104116,2021-09-30,44.0,44.08,"$1,810.01",4,two-year,west,yes,USD,slow connection and long outages at home in the evening,-96.06,yes
+C104123,2022-02-07,44.0,79.13,"$3,155.76",2,yearly,south,no,USD,everything works well so far in the office since the last update,-8.38,no
+C104130,2022-07-08,50.0,66.52,"$3,213.21",1,yearly,south,yes,USD,billing error again this month since the last update for my family,-1.11,no
+C104137,2023-01-24,21.0,42.16,$830.49,3,monthly,west,yes,USD,thinking about leaving for a cheaper provider in the office since the last update,106.17,yes
+C104144,2021-07-03,42.0,57.02,"$2,578.65",1,monthly,south,no,USD,support never answered my request at home since the last update,10.13,no
+C104151,2021-05-10,27.0,57.81,"$1,566.20",0,monthly,east,yes,USD,everything works well so far in the office in the evening,5.5,no
+C104158,2021-02-09,17.0,49.57,$843.64,0,monthly,east,no,USD,quick and friendly support at home in the evening,0.56,no
+C104165,2024-03-19,14.0,96.75,"$1,384.90",1,yearly,north,yes,USD,,-118.36,yes
+C104172,2021-06-15,11.0,27.69,$304.20,0,yearly,south,yes,USD,no problems with the service in the office for my family,1.42,no
+C104179,2023-01-02,43.0,68.86,"$2,805.70",0,yearly,north,no,USD,quick and friendly support in the evening at home,-4.54,no
+C104186,2023-11-30,22.0,67.97,"$1,565.24",1,monthly,south,yes,USD,quick and friendly support in the office in the evening,0.87,no
+C104193,2024-03-15,11.0,51.57,$594.26,3,monthly,west,yes,USD,no problems with the service in the evening for my family,43.79,yes
+C104200,2022-05-24,19.0,64.69,"$1,329.63",1,yearly,north,yes,USD,support never answered my request for my family at home,-42.94,yes
+C104207,2021-08-05,71.0,77.8,"$5,511.19",0,two-year,west,yes,USD,no problems with the service since the last update in the office,1.05,no
+C104214,2023-03-08,5.0,64.75,$299.85,0,monthly,east,no,USD,no problems with the service on weekends for my family,-1.24,no
+C104221,2023-05-04,6.0,69.51,$455.66,1,monthly,north,no,USD,thinking about leaving for a cheaper provider since the last update for my family,-91.23,yes
+C104228,2022-10-26,56.0,74.47,"$3,765.82",0,monthly,north,yes,USD,no problems with the service in the office since the last update,6.13,no
+C104235,2021-09-02,5.0,25.42,$118.38,1,two-year,east,yes,USD,billing error again this month since the last update for my family,2.36,no
+C104242,2023-11-23,54.0,88.61,"$4,983.29",2,monthly,west,yes,USD,good price for the speed on weekends since the last update,-1.15,no
+C104249,2021-04-13,13.0,103.01,"$1,436.31",1,two-year,east,no,USD,thinking about leaving for a cheaper provider since the last update at home,-2.96,no
+C104256,2022-08-23,29.0,79.65,"$2,514.51",0,yearly,,yes,USD,everything works well so far since the last update in the office,0.77,no
+C104263,2022-06-19,52.0,80.25,"$4,252.58",1,monthly,,yes,USD,no problems with the service in the evening in the evening,2.3,no
+C104270,2022-10-19,52.0,36.65,"$1,820.52",0,yearly,east,yes,USD,quick and friendly support in the evening on weekends,3.43,no
+C104277,2022-07-23,37.0,59.87,"$2,007.29",2,monthly,north,no,USD,thinking about leaving for a cheaper provider at home in the office,5.88,no
+C104284,2022-07-06,21.0,47.38,"$1,041.70",1,yearly,east,yes,USD,billing error again this month at home for my family,1.89,no
+C104291,2022-11-04,17.0,51.43,$899.10,1,monthly,south,no,USD,good price for the speed since the last update in the evening,-4.36,no
+C104298,2021-12-12,17.0,79.41,"$1,246.38",1,two-year,south,yes,USD,thinking about leaving for a cheaper provider in the evening on weekends,8.08,no
+C104305,2022-07-17,60.0,47.53,"$2,992.47",1,monthly,west,yes,USD,,4.65,no
+C104312,2023-02-17,28.0,59.66,"$1,820.77",0,yearly,south,no,USD,billing error again this month since the last update in the office,3.35,no
+C104319,2021-08-26,48.0,27.65,"$1,243.94",1,yearly,east,no,USD,billing error again this month for my family in the office,5.34,no
+C104326,2023-08-23,1.0,59.15,$60.37,2,monthly,north,yes,USD,slow connection and long outages for my family since the last update,-5.82,no
+C104333,2023-04-02,,63.62,"$1,001.25",2,two-year,north,no,USD,everything works well so far for my family in the evening,-1.41,no
+C104340,2023-02-21,27.0,49.31,"$1,362.02",2,monthly,east,yes,USD,quick and friendly support at home for my family,-1.96,no
+C104347,2021-11-19,16.0,49.04,$724.64,0,two-year,west,no,USD,quick and friendly support since the last update at home,4.76,no
+C104354,2024-02-26,83.0,95.96,"$8,598.87",1,two-year,west,no,USD,no problems with the service at home on weekends,-4.6,no
+C104361,2021-12-18,7.0,40.22,$269.93,1,yearly,east,yes,USD,everything works well so far since the last update on weekends,-1.21,no
+C104368,2023-08-24,32.0,43.09,"$1,417.88",1,yearly,west,no,USD,,6.05,no
+C104375,2023-07-30,41.0,47.44,"$1,841.64",0,yearly,south,yes,USD,,2.62,no
+C104382,2024-04-08,10.0,83.58,$782.29,2,two-year,north,yes,USD,no problems with the service on weekends since the last update,-1.46,no
+C104389,2023-04-02,40.0,99.83,"$4,359.51",1,monthly,south,yes,USD,good price for the speed at home on weekends,7.48,no
+C104396,2024-01-04,30.0,67.98,"$1,940.74",1,yearly,south,yes,USD,billing error again this month on weekends in the office,-5.19,no
+C104403,2023-05-26,,49.09,"$6,426.36",1,yearly,north,yes,USD,quick and friendly support on weekends in the evening,1.85,no
+C104410,2022-08-11,58.0,54.3,"$3,376.60",1,two-year,,no,USD,,-0.84,no
+C104417,2024-01-15,21.0,81.17,"$1,724.09",0,monthly,south,yes,USD,thinking about leaving for a cheaper provider for my family at home,2.07,no
+C104424,2022-12-18,44.0,45.6,"$2,031.25",0,yearly,north,yes,USD,billing error again this month in the office in the evening,-1.03,no
+C104431,2023-10-24,30.0,88.15,"$2,396.06",0,monthly,,yes,USD,quick and friendly support on weekends on weekends,-3.24,no
+C104438,2021-03-03,15.0,87.5,"$1,383.48",0,monthly,north,yes,USD,quick and friendly support for my family since the last update,0.9,no
+C104445,2021-09-24,35.0,63.26,"$2,295.09",0,monthly,south,no,USD,no problems with the service since the last update for my family,-5.14,no
+C104452,2022-05-14,32.0,73.63,"$2,396.66",1,yearly,,yes,USD,everything works well so far since the last update on weekends,2.15,no
+C104459,2024-03-20,,75.5,"$5,054.71",2,monthly,west,yes,USD,slow connection and long outages for my family in the evening,-1.21,no
+C104466,2022-08-14,5.0,89.98,$447.27,3,two-year,north,yes,USD,billing error again this month in the evening at home,-116.07,yes
+C104473,2022-09-20,6.0,43.07,$252.35,1,monthly,west,no,USD,thinking about leaving for a cheaper provider for my family for my family,-1.71,no
+C104480,2021-10-18,11.0,83.26,$959.97,1,monthly,east,no,USD,good price for the speed in the evening at home,-2.6,no
+C104487,2022-11-05,36.0,55.25,"$1,986.94",1,yearly,south,no,USD,good price for the speed since the last update on weekends,1.63,no
+C104494,2024-03-31,47.0,48.18,"$2,312.61",1,monthly,north,yes,USD,,4.92,no
+C104501,2021-12-04,20.0,63.85,"$1,188.26",2,monthly,west,yes,USD,good price for the speed for my family for my family,-8.12,no
+C104508,2023-11-22,27.0,58.14,"$1,475.89",1,yearly,east,yes,USD,quick and friendly support on weekends for my family,0.52,no
+C104515,2022-04-13,23.0,44.23,$952.69,0,monthly,east,no,USD,quick and friendly support in the evening in the evening,2.52,no
+C104522,2022-11-22,4.0,33.25,$141.05,0,two-year,west,no,USD,quick and friendly support at home at home,-5.56,no
+C104529,2022-11-03,10.0,45.04,$494.87,0,monthly,west,no,USD,quick and friendly support on weekends for my family,-3.42,no
+C104536,2023-11-18,,88.14,"$4,052.58",1,two-year,south,no,USD,everything works well so far for my family in the evening,2.58,no
+C104543,2021-02-13,40.0,97.33,"$3,933.86",0,monthly,west,yes,USD,no problems with the service for my family for my family,-3.21,no
+C104550,2021-01-28,50.0,73.7,"$3,894.82",0,two-year,east,no,USD,quick and friendly support in the evening in the office,-2.47,no
+C104557,2023-05-18,36.0,83.35,"$2,772.82",2,monthly,east,no,USD,billing error again this month for my family at home,6.82,no
+C104564,2022-05-01,1.0,52.7,$50.90,2,two-year,south,no,USD,no problems with the service on weekends for my family,-3.67,no
+C104571,2022-02-26,28.0,60.61,"$1,846.21",1,monthly,east,no,USD,everything works well so far since the last update at home,-3.36,no
+C104578,2023-12-22,29.0,67.09,"$1,866.50",2,monthly,south,no,USD,good price for the speed since the last update since the last update,-9.08,no
+C104585,2023-04-14,6.0,42.54,$237.81,2,yearly,west,no,USD,thinking about leaving for a cheaper provider in the office at home,-4.27,no
+C104592,2021-01-28,74.0,44.18,"$3,226.07",0,yearly,south,no,USD,quick and friendly support at home on weekends,-4.81,no
+C104599,2023-06-01,20.0,63.75,"$1,343.38",2,yearly,west,yes,USD,good price for the speed in the office for my family,6.8,no
+C104606,2022-11-07,43.0,56.23,"$2,653.48",0,yearly,south,no,USD,,4.84,no
+C104613,2023-01-16,39.0,42.86,"$1,515.12",0,monthly,west,yes,USD,good price for the speed in the evening at home,-4.94,no
+C104620,2021-06-23,35.0,68.96,"$2,479.60",1,monthly,west,yes,USD,good price for the speed on weekends at home,-52.49,yes
+C104627,2021-04-03,57.0,57.26,"$3,485.87",2,yearly,south,no,USD,good price for the speed at home in the office,3.08,no
+C104634,2022-06-16,20.0,80.38,"$1,709.17",1,yearly,south,no,USD,everything works well so far at home in the office,-0.67,no
+C104641,2022-11-10,43.0,,"$2,885.38",1,yearly,south,no,USD,no problems with the service since the last update at home,3.23,no
+C104648,2023-03-18,31.0,56.59,"$1,805.55",1,monthly,west,no,USD,everything works well so far on weekends in the office,1.54,no
+C104655,2022-03-05,7.0,64.3,$481.51,0,two-year,north,no,USD,no problems with the service at home for my family,-2.98,no
+C104662,2021-06-22,13.0,58.9,$750.78,1,monthly,north,no,USD,good price for the speed in the office on weekends,-6.9,no
+C104669,2023-05-11,7.0,49.98,$356.22,1,two-year,west,no,USD,everything works well so far for my family at home,-3.55,no
+C104676,2023-09-27,5.0,54.76,$276.49,1,monthly,east,yes,USD,thinking about leaving for a cheaper provider in the evening for my family,46.99,yes
+C104683,2023-05-07,32.0,75.49,"$2,387.73",1,yearly,west,yes,USD,no problems with the service on weekends in the office,-1.37,no
+C104690,2021-08-16,5.0,73.64,$364.40,2,two-year,west,no,USD,everything works well so far at home for my family,-2.88,no
+C104697,2022-08-30,44.0,85.15,"$3,901.85",0,monthly,south,no,USD,no problems with the service for my family in the evening,3.88,no
+C104704,2024-03-29,18.0,31.53,$527.93,1,yearly,south,no,USD,everything works well so far on weekends for my family,-4.16,no
+C104711,2023-05-31,18.0,54.92,"$1,054.52",0,monthly,south,yes,USD,quick and friendly support in the evening in the office,3.55,no
+C104718,2022-03-12,7.0,54.54,$397.79,3,monthly,east,no,USD,no problems with the service on weekends for my family,-1.87,no
+C104725,2021-06-25,29.0,65.09,"$1,775.05",1,monthly,north,no,USD,,0.47,no
+C104732,2022-06-10,10.0,53.86,$522.31,0,yearly,north,yes,USD,good price for the speed in the evening for my family,-4.38,no
+C104739,2023-09-10,35.0,52.76,"$1,972.67",2,monthly,west,no,USD,no problems with the service in the evening for my family,0.0,no
+C104746,2021-11-29,36.0,76.09,"$2,697.58",1,two-year,west,yes,USD,no problems with the service since the last update since the last update,-3.05,no
+C104753,2024-03-12,4.0,65.21,$278.97,0,monthly,east,yes,USD,billing error again this month in the office at home,-6.85,no
+C104760,2022-11-08,32.0,41.01,"$1,285.69",2,monthly,west,no,USD,slow connection and long outages since the last update since the last update,-0.04,no
+C104767,2023-12-20,2.0,86.02,$189.01,2,monthly,west,yes,USD,everything works well so far for my family in the office,-49.14,yes
+C104774,2021-09-09,40.0,79.94,"$3,127.76",3,monthly,north,yes,USD,no problems with the service on weekends at home,3.3,no
+C104781,2023-09-05,2.0,51.67,$113.34,0,monthly,east,yes,USD,good price for the speed on weekends for my family,1.15,no
+C104788,2021-10-11,8.0,76.96,$601.46,0,monthly,west,no,USD,thinking about leaving for a cheaper provider on weekends for my family,-71.69,yes
+C104795,2022-05-05,54.0,48.77,"$2,591.68",2,monthly,east,yes,USD,quick and friendly support on weekends at home,-2.39,no
+C104802,2021-08-20,,82.26,"$1,999.36",1,monthly,east,no,USD,good price for the speed in the evening for my family,118.23,yes
+C104809,2024-01-28,37.0,58.08,"$2,271.96",4,yearly,east,yes,USD,slow connection and long outages in the evening since the last update,-4.39,no
+C104816,2022-11-05,1.0,47.55,$43.54,1,monthly,west,no,USD,good price for the speed since the last update at home,5.15,no
+C104823,2022-11-09,39.0,55.28,"$2,277.39",2,yearly,west,yes,USD,quick and friendly support for my family since the last update,6.0,no
+C104830,2021-05-06,10.0,48.22,$482.03,0,monthly,north,no,USD,everything works well so far at home in the office,3.04,no
+C104837,2021-09-19,65.0,65.46,"$4,562.23",0,monthly,west,yes,USD,support never answered my request for my family in the evening,1.22,no
+C104844,2022-06-15,23.0,,"$1,534.68",0,monthly,south,yes,USD,quick and friendly support since the last update in the evening,2.34,no
+C104851,2022-10-16,20.0,62.64,"$1,364.81",1,monthly,south,no,USD,good price for the speed since the last update in the office,1.95,no
+C104858,2021-05-10,4.0,51.98,$208.54,3,two-year,east,no,USD,no problems with the service in the evening since the last update,-6.81,no
+C104865,2023-10-22,10.0,15.0,$141.79,2,monthly,east,yes,USD,,90.06,yes
+C104872,2022-08-28,21.0,63.67,"$1,450.39",1,monthly,east,yes,USD,no problems with the service at home for my family,4.7,no
+C104879,2023-03-28,56.0,27.87,"$1,683.70",1,monthly,west,no,USD,everything works well so far since the last update on weekends,4.68,no
+C104886,2021-02-01,53.0,66.4,"$3,758.64",1,two-year,west,yes,USD,no problems with the service for my family in the evening,0.97,no
+C104893,2023-09-30,18.0,82.35,"$1,511.86",2,yearly,east,yes,USD,no problems with the service since the last update in the office,-1.2,no
+C104900,2021-07-02,7.0,66.93,$446.31,2,yearly,west,yes,USD,everything works well so far in the office in the office,-1.49,no
+C104907,2021-02-15,7.0,54.99,$347.78,2,yearly,west,yes,USD,no problems with the service in the office in the evening,-2.12,no
+C104914,2022-10-27,67.0,58.76,"$4,182.70",0,monthly,west,yes,USD,good price for the speed at home for my family,-3.63,no
+C104921,2024-03-12,28.0,59.6,"$1,722.06",0,yearly,east,no,USD,good price for the speed since the last update in the office,-7.58,no
+C104928,2024-04-10,,52.11,$411.92,1,monthly,south,yes,USD,support never answered my request in the office for my family,0.61,no
+C104935,2024-01-16,61.0,51.49,"$3,149.60",1,yearly,west,no,USD,slow connection and long outages in the office in the evening,-1.76,no
+C104942,2022-06-08,33.0,45.37,"$1,583.57",0,monthly,north,no,USD,everything works well so far in the evening for my family,-0.82,no
+C104949,2022-08-30,39.0,83.39,"$3,077.39",2,yearly,north,yes,USD,good price for the speed for my family at home,6.79,no
+C104956,2022-05-14,41.0,61.72,"$2,287.91",0,monthly,north,no,USD,slow connection and long outages for my family since the last update,2.36,no
+C104963,2024-01-16,29.0,79.21,"$2,110.73",1,monthly,north,yes,USD,good price for the speed for my family for my family,-2.75,no
+C104970,2024-02-05,14.0,57.5,$883.65,2,yearly,east,yes,USD,no problems with the service for my family for my family,2.31,no
+C104977,2021-08-10,4.0,,$238.46,2,two-year,north,yes,USD,everything works well so far since the last update in the evening,-5.92,no
+C104984,2022-10-04,6.0,58.93,$387.33,2,monthly,west,yes,USD,quick and friendly support in the evening in the evening,4.18,no
+C104991,2022-03-18,10.0,70.33,$636.92,0,monthly,south,no,USD,good price for the speed since the last update at home,1.06,no
+C104998,2023-07-01,33.0,76.88,"$2,624.36",1,monthly,north,yes,USD,everything works well so far on weekends since the last update,-0.74,no
+C105005,2021-07-25,12.0,66.31,$800.01,2,yearly,south,no,USD,no problems with the service for my family at home,2.28,no
+C105012,2022-06-08,40.0,49.87,"$1,992.68",2,two-year,west,yes,USD,thinking about leaving for a cheaper provider since the last update at home,5.77,no
+C105019,2023-03-18,42.0,47.96,"$1,812.96",0,monthly,west,no,USD,billing error again this month since the last update for my family,-1.81,no
+C105026,2024-01-05,61.0,,"$5,679.81",2,monthly,east,yes,USD,support never answered my request in the evening on weekends,104.02,yes
+C105033,2024-01-10,62.0,56.96,"$3,613.78",1,monthly,west,yes,USD,quick and friendly support at home at home,8.38,no
+C105040,2023-07-08,65.0,56.76,"$3,936.13",2,two-year,south,no,USD,no problems with the service for my family for my family,0.08,no
+C105047,2024-01-26,27.0,88.37,"$2,543.78",0,monthly,north,no,USD,,5.93,no
+C105054,2021-05-12,,81.58,"$2,166.30",0,monthly,west,yes,USD,no problems with the service in the office on weekends,-2.65,no
+C105061,2021-04-09,13.0,71.61,$848.84,1,yearly,west,yes,USD,no problems with the service at home in the office,1.52,no
+C105068,2022-05-09,28.0,54.81,"$1,650.38",0,two-year,east,yes,USD,,-2.52,no
+C105075,2023-07-15,25.0,104.36,"$2,621.27",1,yearly,east,no,USD,support never answered my request on weekends at home,112.84,yes
+C105082,2021-05-29,13.0,69.07,$964.21,1,monthly,east,yes,USD,no problems with the service in the evening on weekends,-57.63,yes
+C105089,2022-11-05,3.0,71.85,$233.16,0,monthly,west,no,USD,quick and friendly support on weekends in the evening,-2.63,no
+C105096,2023-12-29,57.0,58.92,"$3,077.08",0,monthly,east,no,USD,,6.16,no
+C105103,2021-09-26,34.0,36.54,"$1,220.02",1,two-year,south,no,USD,,1.36,no
+C105110,2022-04-19,9.0,37.97,$342.12,2,yearly,north,yes,USD,thinking about leaving for a cheaper provider for my family at home,-70.26,yes
+C105117,2023-12-13,15.0,69.33,"$1,061.20",1,monthly,west,yes,USD,quick and friendly support on weekends in the evening,-0.91,no
+C105124,2023-05-29,40.0,69.05,"$3,004.12",3,monthly,west,no,USD,everything works well so far in the office in the evening,-88.18,yes
+C105131,2022-09-30,14.0,57.68,$732.43,1,yearly,north,yes,USD,everything works well so far for my family in the evening,-4.81,no
+C105138,2021-03-31,29.0,40.91,"$1,210.68",0,monthly,south,yes,USD,quick and friendly support in the office on weekends,-2.29,no
+C105145,2021-02-23,47.0,36.05,"$1,691.52",1,yearly,south,yes,USD,support never answered my request on weekends in the evening,-1.88,no
+C105152,2022-08-22,42.0,56.1,"$2,183.85",2,two-year,north,yes,USD,no problems with the service in the office for my family,0.15,no
+C105159,2022-03-31,20.0,35.79,$742.24,1,two-year,south,no,USD,quick and friendly support at home in the office,-3.13,no
+C105166,2021-03-21,10.0,78.18,$817.46,1,yearly,east,no,USD,no problems with the service since the last update since the last update,-7.36,no
+C105173,2023-04-02,17.0,82.75,"$1,298.34",0,yearly,south,yes,USD,,-2.11,no
+C105180,2024-04-04,40.0,112.92,"$4,159.37",0,monthly,east,no,USD,quick and friendly support at home in the evening,3.5,no
+C105187,2023-10-22,20.0,77.81,"$1,552.43",1,monthly,south,yes,USD,good price for the speed since the last update on weekends,-5.4,no
+C105194,2022-02-23,67.0,51.33,"$3,753.24",0,monthly,east,yes,USD,good price for the speed for my family for my family,2.46,no
+C105201,2021-08-30,73.0,46.31,"$3,604.46",0,yearly,south,yes,USD,quick and friendly support on weekends since the last update,1.83,no
+C105208,2022-03-01,62.0,15.0,$960.58,2,yearly,,yes,USD,billing error again this month on weekends at home,-1.76,no
+C105215,2022-12-15,39.0,51.29,"$1,958.83",1,two-year,south,yes,USD,quick and friendly support in the evening since the last update,1.24,no
+C105222,2023-07-25,7.0,58.81,$448.82,0,two-year,west,no,USD,good price for the speed on weekends on weekends,-2.96,no
+C105229,2021-04-17,69.0,79.42,"$5,451.73",1,monthly,east,yes,USD,support never answered my request for my family for my family,-1.58,no
+C105236,2022-11-19,40.0,73.01,"$2,709.29",1,monthly,south,yes,USD,support never answered my request for my family in the office,-4.04,no
+C105243,2024-01-03,13.0,72.59,$962.22,2,monthly,east,yes,USD,slow connection and long outages for my family at home,93.07,yes
+C105250,2022-09-16,11.0,65.85,$665.40,1,monthly,south,no,USD,everything works well so far in the office at home,5.45,no
+C105257,2021-01-15,14.0,73.9,"$1,110.17",0,two-year,west,no,USD,good price for the speed at home since the last update,-2.69,no
+C105264,2021-07-03,26.0,88.06,"$2,290.88",0,yearly,west,yes,USD,good price for the speed in the evening in the office,4.76,no
+C105271,2024-03-14,6.0,42.83,$269.18,1,monthly,west,yes,USD,everything works well so far on weekends on weekends,-8.46,no
+C105278,2023-01-16,52.0,53.77,"$2,992.26",0,monthly,east,yes,USD,quick and friendly support in the evening in the evening,-3.51,no
+C105285,2022-11-13,17.0,37.01,$665.51,2,yearly,east,yes,USD,everything works well so far for my family in the evening,-4.01,no
+C105292,2022-11-24,35.0,91.14,"$3,375.79",0,two-year,south,no,USD,quick and friendly support in the evening at home,6.84,no
+C105299,2023-06-25,4.0,85.34,$360.86,0,yearly,south,no,USD,no problems with the service in the office on weekends,-2.34,no
+C105306,2022-05-31,120.0,75.54,"$8,857.53",1,monthly,east,yes,USD,billing error again this month in the evening in the office,3.1,no
+C105313,2023-03-18,47.0,40.43,"$1,721.09",0,monthly,east,yes,USD,,-8.14,no
+C105320,2022-06-06,21.0,65.11,"$1,299.99",1,yearly,east,yes,USD,thinking about leaving for a cheaper provider at home in the office,0.46,no
+C105327,2022-09-02,8.0,57.78,$476.15,1,two-year,south,yes,USD,good price for the speed in the office in the office,2.26,no
+C105334,2022-01-05,62.0,63.45,"$3,789.47",1,monthly,north,yes,USD,everything works well so far on weekends in the office,-0.14,no
+C105341,2022-06-13,16.0,58.61,"$1,028.96",2,monthly,north,yes,USD,quick and friendly support in the office in the evening,-10.82,no
+C105348,2021-03-30,16.0,71.36,"$1,099.62",2,monthly,east,no,USD,thinking about leaving for a cheaper provider on weekends for my family,0.71,no
+C105355,2021-09-10,10.0,54.89,$571.78,1,monthly,south,yes,USD,everything works well so far at home in the office,3.23,no
+C105362,2021-01-30,7.0,77.38,$500.76,1,monthly,west,no,USD,no problems with the service since the last update in the office,-75.51,yes
+C105369,2021-12-13,21.0,66.35,"$1,380.89",3,yearly,north,no,USD,no problems with the service on weekends since the last update,1.59,no
+C105376,2021-10-22,23.0,56.72,"$1,383.40",2,yearly,south,yes,USD,,-6.72,no
+C105383,2021-04-26,16.0,59.99,"$1,038.60",0,monthly,east,yes,USD,quick and friendly support on weekends on weekends,-0.83,no
+C105390,2024-03-19,8.0,54.07,$395.55,0,monthly,east,yes,USD,quick and friendly support in the evening for my family,-80.71,yes
+C105397,2021-11-21,62.0,76.65,"$5,041.98",0,monthly,north,no,USD,everything works well so far on weekends for my family,-3.26,no
+C105404,2023-05-14,65.0,57.11,"$4,057.54",0,yearly,east,no,USD,everything works well so far on weekends since the last update,2.25,no
+C105411,2023-02-27,10.0,67.31,$608.92,2,monthly,east,no,USD,quick and friendly support for my family at home,-1.9,no
+C105418,2021-04-29,54.0,54.94,"$3,152.96",1,monthly,north,yes,USD,,0.37,no
+C105425,2022-10-27,23.0,35.27,$737.04,0,yearly,south,yes,USD,slow connection and long outages on weekends for my family,3.02,no
+C105432,2023-01-13,,78.31,"$1,702.91",1,two-year,west,no,USD,no problems with the service for my family for my family,-2.82,no
+C105439,2022-11-15,81.0,42.95,"$3,818.44",1,monthly,north,no,USD,good price for the speed on weekends in the office,11.42,no
+C105446,2023-03-13,76.0,74.22,"$5,173.04",0,two-year,west,yes,USD,no problems with the service since the last update in the office,0.61,no
+C105453,2022-09-30,16.0,69.56,"$1,167.77",2,monthly,south,no,USD,billing error again this month at home in the office,62.57,yes
+C105460,2023-11-11,37.0,32.19,"$1,098.24",0,monthly,south,yes,USD,good price for the speed for my family at home,-2.95,no
+C105467,2024-02-12,13.0,45.0,$594.81,0,two-year,west,no,USD,good price for the speed on weekends in the office,0.25,no
+C105474,2023-04-23,4.0,52.75,$204.53,1,two-year,south,yes,USD,no problems with the service on weekends in the evening,-1.07,no
+C105481,2023-10-21,42.0,47.23,"$2,006.74",0,monthly,east,no,USD,no problems with the service in the evening in the office,-5.82,no
+C105488,2022-04-16,31.0,40.72,"$1,327.50",1,yearly,north,yes,USD,quick and friendly support on weekends in the office,-6.11,no
+C105495,2021-11-16,38.0,75.32,"$2,686.67",5,yearly,north,no,USD,no problems with the service in the evening for my family,-107.63,yes
+C105502,2023-12-08,89.0,57.69,"$4,928.44",1,monthly,north,no,USD,good price for the speed since the last update for my family,-0.35,no
+C105509,2022-11-03,17.0,68.94,"$1,081.87",0,yearly,,no,USD,no problems with the service for my family at home,-10.5,no
+C105516,2024-04-01,32.0,54.25,"$1,703.96",0,yearly,north,no,USD,everything works well so far in the office since the last update,-8.56,no
+C105523,2024-03-11,25.0,67.5,"$1,546.08",0,monthly,east,yes,USD,quick and friendly support for my family for my family,-1.23,no
+C105530,2022-07-03,3.0,48.48,$131.73,0,monthly,south,no,USD,billing error again this month on weekends on weekends,-0.27,no
+C105537,2021-11-21,18.0,61.52,"$1,158.95",0,yearly,north,no,USD,everything works well so far in the office on weekends,2.43,no
+C105544,2021-09-12,4.0,72.47,$301.72,1,yearly,west,no,USD,no problems with the service since the last update at home,-4.95,no
+C105551,2023-04-25,23.0,,"$1,308.54",0,monthly,south,no,USD,,2.37,no
+C105558,2021-03-28,8.0,53.77,$443.38,1,yearly,west,yes,USD,quick and friendly support at home at home,-1.23,no
+C105565,2023-02-20,7.0,42.44,$307.47,1,monthly,north,no,USD,thinking about leaving for a cheaper provider for my family in the evening,-2.03,no
+C105572,2021-12-26,57.0,65.02,"$3,590.41",1,monthly,west,no,USD,quick and friendly support in the evening at home,-0.57,no
+C105579,2023-03-18,15.0,68.21,$981.08,2,monthly,east,yes,USD,everything works well so far in the evening on weekends,3.94,no
+C105586,2021-12-29,17.0,57.35,$922.25,1,yearly,west,yes,USD,everything works well so far for my family on weekends,2.23,no
+C105593,2022-11-02,28.0,48.15,"$1,375.89",0,monthly,west,yes,USD,everything works well so far since the last update at home,3.56,no
+C100427,2024-03-04,31.0,77.19,"$2,620.03",1,monthly,west,yes,USD,good price for the speed in the office in the evening,1.18,no
+C105593,2022-11-02,28.0,48.15,"$1,375.89",0,monthly,west,yes,USD,everything works well so far since the last update at home,3.56,no
+C105229,2021-04-17,69.0,79.42,"$5,451.73",1,monthly,east,yes,USD,support never answered my request for my family for my family,-1.58,no
+C104676,2023-09-27,5.0,54.76,$276.49,1,monthly,east,yes,USD,thinking about leaving for a cheaper provider in the evening for my family,46.99,yes
+C105082,2021-05-29,13.0,69.07,$964.21,1,monthly,east,yes,USD,no problems with the service in the evening on weekends,-57.63,yes
+C100770,2021-02-18,34.0,73.67,"$2,516.60",1,yearly,south,yes,USD,everything works well so far on weekends in the office,-0.92,no
+C102723,2023-02-22,29.0,52.29,"$1,410.90",0,yearly,west,yes,USD,,1.64,no
+C103248,2023-09-19,,41.17,$738.71,4,monthly,north,no,USD,billing error again this month in the office on weekends,-5.05,no
+C100238,2023-01-30,3.0,99.04,$321.25,0,monthly,south,no,USD,billing error again this month in the evening since the last update,-85.06,yes
+C101708,2021-10-15,9.0,79.82,$676.06,2,monthly,south,no,USD,billing error again this month since the last update in the office,99.6,yes
+C101897,2023-01-02,26.0,71.72,"$1,967.08",2,monthly,north,no,USD,everything works well so far on weekends since the last update,-5.06,no
+C101981,2023-09-19,14.0,61.98,$802.10,0,yearly,west,no,USD,slow connection and long outages on weekends since the last update,2.7,no
